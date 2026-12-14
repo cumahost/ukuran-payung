@@ -3,44 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Panduan Ukuran & Visualisasi Payung Promosi | ukuran.payunghujan.com</title>
-  <meta name="description" content="Pahami perbedaan ukuran payung lipat, standar 24 inci, 26 inci, semi golf 28 inci, hingga golf 30 inci dengan visualisasi skala manusia yang mudah dipahami. By Alat Promosi Bali." />
+  <title>Panduan Ukuran & Katalog Warna Kain Payung | ukuran.payunghujan.com</title>
+  <meta name="description" content="Pahami perbedaan ukuran payung lipat, standar 24 inci, 26 inci, semi golf 28 inci, golf 30 inci dengan visualisasi skala manusia serta katalog 46 warna kain polos & lapis silver anti-UV. By Alat Promosi Bali." />
   <link rel="canonical" href="https://ukuran.payunghujan.com/" />
 
   <!-- Open Graph / WhatsApp Link Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ukuran.payunghujan.com/" />
-  <meta property="og:title" content="Panduan Visual Ukuran Payung Promosi — PayungHujan.com" />
-  <meta property="og:description" content="Lihat perbandingan bentangan asli payung lipat, 24&quot;, 26&quot;, Semi Golf 28&quot;, hingga Golf 30&quot; secara interaktif sebelum memesan souvenir." />
+  <meta property="og:title" content="Panduan Visual Ukuran & Katalog Warna Payung — PayungHujan.com" />
+  <meta property="og:description" content="Simulasi ukuran payung interaktif & katalog lengkap 46 pilihan warna kain (polos & lapis silver anti-UV) sebelum memesan souvenir." />
   <meta property="og:site_name" content="PayungHujan.com - Alat Promosi Bali" />
 
   <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232563eb'%3E%3Cpath d='M12 2a10 10 0 0 0-10 10h9v8a2 2 0 0 0 4 0v-1h-2v1a1 1 0 0 1-2 0v-8h9A10 10 0 0 0 12 2z'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23E60000'%3E%3Cpath d='M12 2a10 10 0 0 0-10 10h9v8a2 2 0 0 0 4 0v-1h-2v1a1 1 0 0 1-2 0v-8h9A10 10 0 0 0 12 2z'/%3E%3C/svg%3E" />
   
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   
-  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <!-- Google Fonts: Open Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'sans-serif'],
+            sans: ['Open Sans', 'sans-serif'],
+            display: ['Open Sans', 'sans-serif'],
           },
           colors: {
             brand: {
-              50: '#eff6ff',
-              100: '#dbeafe',
-              500: '#2563eb',
-              600: '#1d4ed8',
-              700: '#1e40af',
-              900: '#0f172a',
+              50: '#fef2f2',
+              100: '#fee2e2',
+              500: '#ef4444',
+              600: '#E60000',
+              700: '#CC0000',
+              900: '#111827',
+            },
+            ap: {
+              red: '#E60000',
+              redDark: '#991B1B',
+              charcoal: '#111827',
+              slate: '#64748B',
             },
             amberbrand: {
               400: '#fbbf24',
@@ -54,7 +60,6 @@
   </script>
 
   <style>
-    /* Custom transitions for smooth SVG scaling */
     .umbrella-transition {
       transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -64,7 +69,6 @@
         linear-gradient(to right, rgba(148, 163, 184, 0.14) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(148, 163, 184, 0.14) 1px, transparent 1px);
     }
-    /* Custom scrollbar for horizontal pill bar on mobile */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -79,131 +83,198 @@
     .animate-fade-down {
       animation: fadeSlideDown 0.25s ease-out forwards;
     }
+    .swatch-silver-bg {
+      background: linear-gradient(135deg, #f1f5f9 0%, #94a3b8 50%, #cbd5e1 100%);
+    }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-600 selection:text-white pb-20 sm:pb-0">
+<body class="bg-[#111827] text-slate-100 antialiased selection:bg-[#E60000] selection:text-white pb-20 sm:pb-0">
 
-  <!-- Top Navigation Bar (Mobile-First with Hamburger Menu) -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
-      <!-- Brand -->
-      <a href="#" class="flex items-center gap-2.5 shrink-0">
-        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-sm shadow-blue-600/20">
-          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+  <!-- STANDOUT TOP NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-gradient-to-r from-[#090D16]/95 via-[#131926]/95 to-[#1F0B10]/95 backdrop-blur-xl border-b border-red-500/25 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.85)]">
+    <!-- Top Crimson-Amber Accent Strip -->
+    <div class="h-[3px] w-full bg-gradient-to-r from-[#E60000] via-red-500 to-amber-500"></div>
+
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 h-15 sm:h-[72px] py-2 sm:py-0 flex items-center justify-between gap-1.5 sm:gap-3">
+      <!-- Standout Brand Logo -->
+      <a href="#" class="group flex items-center gap-2 sm:gap-3 min-w-0 shrink">
+        <div class="relative w-8 h-8 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-gradient-to-br from-[#FF1A1A] via-[#E60000] to-[#880808] flex items-center justify-center text-white shadow-lg shadow-[#E60000]/40 ring-1 ring-white/25 shrink-0 group-hover:scale-105 group-hover:shadow-[#E60000]/60 transition-all duration-300">
+          <svg class="w-4 h-4 sm:w-6 sm:h-6 drop-shadow" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M22 12a10.06 10.06 0 00-20 0Z"/>
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 12v8a2 2 0 004 0"/>
           </svg>
         </div>
-        <div>
-          <span class="font-display font-bold text-slate-900 text-sm sm:text-lg tracking-tight block leading-none">PayungHujan<span class="text-blue-600">.com</span></span>
-          <span class="text-[10px] sm:text-[11px] text-slate-500 font-medium">by Alat Promosi Bali</span>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1">
+            <span class="font-display font-extrabold text-white text-sm sm:text-xl tracking-tight leading-none truncate">PayungHujan<span class="text-[#FF2E2E]">.com</span></span>
+          </div>
+          <span class="text-[10px] sm:text-[11px] text-slate-300/90 font-semibold tracking-wide block mt-0.5 truncate">by Alat Promosi Bali</span>
         </div>
       </a>
 
-      <!-- Desktop Nav -->
-      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
-        <a href="#visualizer" class="hover:text-blue-600 transition-colors">Simulasi Ukuran</a>
-        <a href="#edukasi-inci" class="hover:text-blue-600 transition-colors">Arti Angka Inci</a>
-        <a href="#tabel-perbandingan" class="hover:text-blue-600 transition-colors">Tabel Lengkap</a>
+      <!-- Standout Floating Pill Navigation (Desktop) -->
+      <nav aria-label="Menu Utama" class="hidden lg:flex items-center bg-[#0B0F19]/90 p-1.5 rounded-2xl border border-slate-700/80 shadow-inner shadow-black/50 gap-1">
+        <a href="#visualizer" class="group flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs xl:text-sm font-bold text-slate-200 hover:text-white hover:bg-white/10 transition-all duration-200">
+          <svg class="w-4 h-4 text-[#FF3B3B] group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+          </svg>
+          <span id="navSimulasi">Simulasi Ukuran</span>
+        </a>
+
+        <a href="#edukasi-inci" class="group flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs xl:text-sm font-bold text-slate-200 hover:text-white hover:bg-white/10 transition-all duration-200">
+          <svg class="w-4 h-4 text-amber-400 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+          </svg>
+          <span id="navEdukasi">Arti Angka Inci</span>
+        </a>
+
+        <a href="#tabel-perbandingan" class="group flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs xl:text-sm font-bold text-slate-200 hover:text-white hover:bg-white/10 transition-all duration-200">
+          <svg class="w-4 h-4 text-sky-400 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+          </svg>
+          <span id="navTabel">Tabel Ukuran</span>
+        </a>
+
+        <a href="#katalog-warna" class="group flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs xl:text-sm font-extrabold text-white bg-gradient-to-r from-[#E60000]/25 to-amber-500/20 border border-[#E60000]/50 hover:from-[#E60000]/40 hover:to-amber-500/30 shadow-sm transition-all duration-200">
+          <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+          <span id="navWarna">Pilihan Warna Kain</span>
+          <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded-md bg-[#E60000] text-white leading-none">46</span>
+        </a>
       </nav>
 
-      <!-- Right Actions: CTA + Mobile Hamburger -->
-      <div class="flex items-center gap-2">
-        <a href="#konsultasi" class="inline-flex items-center gap-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl transition-all shadow-sm shadow-blue-600/20 active:scale-95">
-          <span>Mockup Gratis</span>
-          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+      <!-- Right Actions: Language Toggle + Standout CTA + Mobile Hamburger -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <!-- Language Toggle ID / EN -->
+        <div class="inline-flex items-center bg-[#0B0F19] p-0.5 sm:p-1 rounded-xl border border-slate-700/90 shadow-inner" role="group" aria-label="Language Switcher">
+          <button type="button" id="langBtnId" onclick="setLanguage('id')" class="px-1.5 sm:px-2.5 py-1 rounded-lg text-[10px] sm:text-xs font-extrabold transition-all bg-[#E60000] text-white shadow-sm">
+            ID
+          </button>
+          <button type="button" id="langBtnEn" onclick="setLanguage('en')" class="px-1.5 sm:px-2.5 py-1 rounded-lg text-[10px] sm:text-xs font-extrabold transition-all text-slate-400 hover:text-white">
+            EN
+          </button>
+        </div>
+
+        <!-- Primary Standout CTA (Compact on small mobile, full on >= 420px) -->
+        <a href="#konsultasi" id="headerCtaBtn" class="inline-flex items-center gap-1 sm:gap-1.5 bg-gradient-to-r from-[#FF1E1E] via-[#E60000] to-[#B91C1C] hover:from-[#FF3333] hover:to-[#991B1B] text-white text-[11px] sm:text-sm font-extrabold px-2.5 sm:px-4 py-2 sm:py-2.5 rounded-xl transition-all shadow-lg shadow-[#E60000]/40 ring-1 ring-white/25 hover:scale-[1.03] active:scale-95">
+          <span id="headerCtaText" class="hidden min-[380px]:inline">Mockup Gratis</span>
+          <span class="min-[380px]:hidden">Mockup</span>
+          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
           </svg>
         </a>
 
-        <!-- Mobile Menu Button -->
-        <button id="mobileMenuBtn" type="button" aria-label="Buka Menu Navigasi" class="md:hidden p-2 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 active:scale-95 transition-all">
-          <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <!-- Standout Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Buka Menu Navigasi" class="lg:hidden inline-flex items-center gap-1.5 p-2 sm:px-2.5 sm:py-2 rounded-xl bg-slate-800/90 border border-slate-600/80 text-white hover:bg-slate-700 hover:border-[#E60000] shadow-md active:scale-95 transition-all">
+          <svg id="menuIconOpen" class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
-          <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg id="menuIconClose" class="w-5 h-5 text-red-400 hidden" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
           </svg>
+          <span class="text-[11px] font-bold tracking-wide hidden sm:inline">Menu</span>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Dropdown Menu -->
-    <div id="mobileMenuDrawer" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 shadow-lg animate-fade-down">
-      <div class="flex flex-col space-y-1 text-sm font-semibold text-slate-700">
-        <a href="#visualizer" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-blue-50 hover:text-blue-600">
-          <span>1. Simulasi Skala Ukuran</span>
-          <span class="text-xs text-slate-400">→</span>
+    <!-- Standout Mobile Dropdown Menu Drawer -->
+    <div id="mobileMenuDrawer" class="hidden lg:hidden bg-gradient-to-b from-[#131926] to-[#0B0F19] border-b-2 border-[#E60000] px-4 pt-3 pb-5 shadow-2xl animate-fade-down">
+      <div class="flex flex-col space-y-2 text-sm font-bold text-slate-100">
+        <a href="#visualizer" class="mobile-nav-link flex items-center justify-between px-3.5 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-[#E60000]/60 hover:bg-[#E60000]/15 transition-all">
+          <span class="flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-[#E60000]"></span>
+            <span id="mobNav1">1. Simulasi Skala Ukuran</span>
+          </span>
+          <span class="text-xs text-red-400 font-extrabold">→</span>
         </a>
-        <a href="#edukasi-inci" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-blue-50 hover:text-blue-600">
-          <span>2. Kenapa 28" Lebarnya 125 cm?</span>
-          <span class="text-xs text-slate-400">→</span>
+        <a href="#edukasi-inci" class="mobile-nav-link flex items-center justify-between px-3.5 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/60 hover:bg-amber-500/15 transition-all">
+          <span class="flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span id="mobNav2">2. Kenapa 28" Lebarnya 125 cm?</span>
+          </span>
+          <span class="text-xs text-amber-400 font-extrabold">→</span>
         </a>
-        <a href="#tabel-perbandingan" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-blue-50 hover:text-blue-600">
-          <span>3. Tabel Perbandingan Lengkap</span>
-          <span class="text-xs text-slate-400">→</span>
+        <a href="#tabel-perbandingan" class="mobile-nav-link flex items-center justify-between px-3.5 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-sky-400/60 hover:bg-sky-500/15 transition-all">
+          <span class="flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+            <span id="mobNav3">3. Tabel Perbandingan Ukuran</span>
+          </span>
+          <span class="text-xs text-sky-400 font-extrabold">→</span>
         </a>
-        <a href="#konsultasi" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-xl bg-blue-50 text-blue-700 mt-1">
-          <span>4. Tanya Harga &amp; Mockup Gratis</span>
-          <span class="text-xs font-bold">Gratis</span>
+        <a href="#katalog-warna" class="mobile-nav-link flex items-center justify-between px-3.5 py-3 rounded-xl bg-gradient-to-r from-[#E60000]/20 to-amber-500/15 border border-[#E60000]/50 text-white transition-all">
+          <span class="flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+            <span id="mobNav4">4. Katalog 46 Warna Kain</span>
+          </span>
+          <span class="text-[11px] font-extrabold px-2 py-0.5 rounded-md bg-[#E60000] text-white">Polos &amp; Silver</span>
+        </a>
+        <a href="#konsultasi" class="mobile-nav-link flex items-center justify-between px-3.5 py-3 rounded-xl bg-gradient-to-r from-[#E60000] to-[#B91C1C] text-white shadow-lg shadow-[#E60000]/30 mt-1">
+          <span id="mobNav5">5. Tanya Harga &amp; Mockup Gratis</span>
+          <span id="mobNav5Badge" class="text-[11px] font-extrabold px-2 py-0.5 rounded-md bg-white text-[#E60000]">Gratis</span>
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section (Mobile-First Compact & Impactful) -->
-  <section class="relative overflow-hidden bg-gradient-to-b from-slate-900 via-slate-900 to-blue-950 text-white pt-8 pb-12 sm:pt-14 sm:pb-20">
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#450A0A] via-[#111827] to-[#090D16] text-white pt-8 pb-14 sm:pt-14 sm:pb-22">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#E60000]/20 rounded-full blur-3xl pointer-events-none"></div>
     <div class="absolute inset-0 opacity-20 grid-pattern pointer-events-none"></div>
     <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
       <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-200 text-[11px] sm:text-xs font-medium mb-3 sm:mb-4">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#E60000]/20 border border-[#E60000]/40 text-red-200 text-[11px] sm:text-xs font-medium mb-3 sm:mb-4">
           <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-          Panduan Visual Sebelum Memesan Souvenir Payung
+          <span id="heroBadge">Panduan Visual Ukuran &amp; Warna Sebelum Memesan Souvenir</span>
         </div>
-        <h1 class="font-display text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-3 sm:mb-4">
+        <h1 id="heroTitle" class="font-display text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-snug sm:leading-tight mb-3 sm:mb-4">
           Jangan Salah Pilih Ukuran! Lihat <span class="text-amber-400">Bentangan Asli Payung</span> Secara Visual.
         </h1>
-        <p class="text-slate-300 text-sm sm:text-lg leading-relaxed max-w-2xl">
-          Banyak yang mengira <strong>"Payung 28 inci"</strong> lebarnya cuma 71 cm. Padahal, angka inci pada payung adalah <strong>panjang 1 sisi jari-jarinya</strong>. Ketuk ukuran di bawah untuk melihat skala aslinya.
+        <p id="heroDesc" class="text-slate-300 text-sm sm:text-lg leading-relaxed max-w-2xl mb-5">
+          Banyak yang mengira <strong>"Payung 28 inci"</strong> lebarnya cuma 71 cm. Padahal, angka inci pada payung adalah <strong>panjang 1 sisi jari-jarinya</strong>. Ketuk ukuran di bawah atau cek katalog warna kain kami.
         </p>
+        <div class="flex flex-wrap gap-2.5">
+          <a href="#visualizer" id="heroBtnSize" class="inline-flex items-center gap-2 bg-gradient-to-r from-[#E60000] to-[#B91C1C] hover:from-[#CC0000] hover:to-[#991B1B] text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl transition-all shadow-lg shadow-[#E60000]/25">
+            <span>Simulasi Ukuran</span>
+          </a>
+          <a href="#katalog-warna" id="heroBtnColor" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl transition-all">
+            <span>Lihat 46 Warna Kain</span>
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Main Interactive Visualizer Section -->
   <main id="visualizer" class="max-w-6xl mx-auto px-3 sm:px-6 -mt-6 sm:-mt-8 relative z-20">
-    <div class="bg-white rounded-2xl sm:rounded-3xl shadow-xl shadow-slate-200/70 border border-slate-200/80 overflow-hidden">
+    <div class="bg-white text-slate-800 rounded-2xl sm:rounded-3xl shadow-2xl shadow-black/50 border border-slate-700/40 overflow-hidden">
       
       <!-- Step 1: Mobile-First Responsive Selector Grid -->
       <div class="bg-slate-50/95 border-b border-slate-200 p-3.5 sm:p-5">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3">
           <span class="text-xs font-bold uppercase tracking-wider text-slate-600 flex items-center gap-1.5">
-            <span class="w-5 h-5 rounded-full bg-blue-600 text-white inline-flex items-center justify-center text-[11px]">1</span>
-            Ketuk Ukuran Payung:
+            <span class="w-5 h-5 rounded-full bg-[#E60000] text-white inline-flex items-center justify-center text-[11px]">1</span>
+            <span id="step1Label">Ketuk Ukuran Payung:</span>
           </span>
           <label class="inline-flex items-center justify-between sm:justify-start gap-2 text-xs font-medium text-slate-700 cursor-pointer select-none bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-2xs active:bg-slate-50">
-            <span>Bandingkan bayangan dgn <strong>Standar 24"</strong></span>
-            <input type="checkbox" id="compareToggle" class="rounded text-blue-600 focus:ring-blue-500 w-4 h-4">
+            <span id="compareToggleLabel">Bandingkan bayangan dgn <strong>Standar 24"</strong></span>
+            <input type="checkbox" id="compareToggle" class="rounded accent-[#E60000] text-[#E60000] focus:ring-[#E60000] w-4 h-4">
           </label>
         </div>
 
-        <!-- 5 Umbrella Buttons: 2-col grid on mobile -> 5-col grid on desktop -->
-        <div id="sizeSelector" class="grid grid-cols-2 sm:grid-cols-5 gap-2">
-          <!-- Populated dynamically by JS -->
-        </div>
+        <!-- 5 Umbrella Buttons -->
+        <div id="sizeSelector" class="grid grid-cols-2 sm:grid-cols-5 gap-2"></div>
       </div>
 
       <!-- Step 2: Interactive Visual Stage + Detail Card -->
       <div class="grid grid-cols-1 lg:grid-cols-12">
         
         <!-- Left/Top: Visual Scale Canvas (7 cols) -->
-        <div class="lg:col-span-7 p-4 sm:p-8 bg-gradient-to-b from-sky-50/70 via-white to-slate-50 grid-pattern border-b lg:border-b-0 lg:border-r border-slate-200 flex flex-col justify-between relative">
+        <div class="lg:col-span-7 p-4 sm:p-8 bg-gradient-to-br from-slate-100 via-white to-red-50/40 grid-pattern border-b lg:border-b-0 lg:border-r border-slate-200 flex flex-col justify-between relative">
           
           <!-- Top Badge Info inside Canvas -->
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2 sm:mb-4">
             <div class="inline-flex items-center gap-1.5 bg-white/95 backdrop-blur px-2.5 py-1 rounded-xl border border-slate-200 shadow-2xs">
-              <span class="w-2 h-2 rounded-full bg-blue-600"></span>
-              <span class="text-[11px] sm:text-xs font-semibold text-slate-700">Skala Manusia (±170 cm)</span>
+              <span class="w-2 h-2 rounded-full bg-[#E60000]"></span>
+              <span id="humanScaleLabel" class="text-[11px] sm:text-xs font-semibold text-slate-700">Skala Manusia (±170 cm)</span>
             </div>
             <span id="badgeHighlight" class="text-[11px] sm:text-xs font-bold px-2.5 py-1 rounded-xl bg-amber-100 text-amber-800 border border-amber-200">
               Paling Favorit Kantor
@@ -212,17 +283,16 @@
 
           <!-- SVG Proportional Stage -->
           <div class="w-full flex items-center justify-center my-1 sm:my-2">
-            <!-- ViewBox: 440 x 335. Scale: 1 cm = 2.4 px -->
             <svg id="umbrellaStage" viewBox="0 0 440 335" class="w-full max-w-[500px] h-auto overflow-visible select-none" aria-label="Visualisasi Perbandingan Ukuran Payung">
               <defs>
                 <linearGradient id="canopyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#2563eb" />
-                  <stop offset="50%" stop-color="#1d4ed8" />
-                  <stop offset="100%" stop-color="#1e3a8a" />
+                  <stop offset="0%" stop-color="#ef4444" />
+                  <stop offset="55%" stop-color="#E60000" />
+                  <stop offset="100%" stop-color="#7f1d1d" />
                 </linearGradient>
                 <linearGradient id="canopyCenterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#3b82f6" />
-                  <stop offset="100%" stop-color="#1d4ed8" />
+                  <stop offset="0%" stop-color="#f87171" />
+                  <stop offset="100%" stop-color="#dc2626" />
                 </linearGradient>
                 <linearGradient id="woodHandleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                   <stop offset="0%" stop-color="#92400e" />
@@ -236,37 +306,34 @@
 
               <!-- Ground Reference Line -->
               <line x1="16" y1="308" x2="424" y2="308" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" />
-              <!-- Scale Ruler Marks on Ground -->
-              <g id="groundRuler" fill="#94a3b8" font-size="9.5" font-family="Inter, sans-serif" text-anchor="middle">
+              <g id="groundRuler" fill="#94a3b8" font-size="9.5" font-family="Open Sans, sans-serif" text-anchor="middle">
                 <line x1="52" y1="304" x2="52" y2="312" stroke="#94a3b8" stroke-width="1.2"/>
                 <text x="52" y="324">-70 cm</text>
                 <line x1="136" y1="304" x2="136" y2="312" stroke="#94a3b8" stroke-width="1.2"/>
                 <text x="136" y="324">-35 cm</text>
                 <line x1="220" y1="303" x2="220" y2="313" stroke="#64748b" stroke-width="1.5"/>
-                <text x="220" y="324" font-weight="700" fill="#475569">0 (Pusat)</text>
+                <text id="rulerCenterLabel" x="220" y="324" font-weight="700" fill="#475569">0 (Pusat)</text>
                 <line x1="304" y1="304" x2="304" y2="312" stroke="#94a3b8" stroke-width="1.2"/>
                 <text x="304" y="324">+35 cm</text>
                 <line x1="388" y1="304" x2="388" y2="312" stroke="#94a3b8" stroke-width="1.2"/>
                 <text x="388" y="324">+70 cm</text>
               </g>
 
-              <!-- Ghost Comparison Outline (Standard 24" = 105 cm diameter => radius 126px) -->
+              <!-- Ghost Comparison Outline -->
               <g id="ghostComparison" class="opacity-0 transition-opacity duration-300 pointer-events-none">
                 <path d="M 94 115 Q 220 42 346 115 Z" fill="rgba(245, 158, 11, 0.09)" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 4" />
-                <text x="346" y="105" fill="#d97706" font-size="10.5" font-weight="700" text-anchor="end">Standar 24" (105 cm)</text>
+                <text id="ghostLabelText" x="346" y="105" fill="#d97706" font-size="10.5" font-weight="700" text-anchor="end">Standar 24" (105 cm)</text>
               </g>
 
-              <!-- Human Silhouettes (Height ~170cm = ~185px from y=123 to y=308) -->
-              <!-- Person 1 (Primary Holder) -->
+              <!-- Human Silhouettes -->
               <g id="person1" class="umbrella-transition" transform="translate(188, 133)">
                 <circle cx="0" cy="14" r="13" fill="#cbd5e1" />
                 <path d="M -21 42 C -21 32, 21 32, 21 42 L 18 112 L -18 112 Z" fill="#94a3b8" />
                 <rect x="-15" y="112" width="12" height="63" rx="5" fill="#94a3b8" />
                 <rect x="3" y="112" width="12" height="63" rx="5" fill="#94a3b8" />
-                <text x="0" y="80" fill="#ffffff" font-size="9" font-weight="700" text-anchor="middle">1 Orang</text>
+                <text id="person1Label" x="0" y="80" fill="#ffffff" font-size="9" font-weight="700" text-anchor="middle">1 Orang</text>
               </g>
 
-              <!-- Person 2 (Companion) -->
               <g id="person2" class="umbrella-transition" transform="translate(254, 139)" opacity="0.25">
                 <circle cx="0" cy="14" r="12" fill="#cbd5e1" />
                 <path d="M -19 40 C -19 31, 19 31, 19 40 L 16 106 L -16 106 Z" fill="#94a3b8" />
@@ -275,7 +342,7 @@
                 <text id="person2Label" x="0" y="75" fill="#ffffff" font-size="8.5" font-weight="700" text-anchor="middle">Orang ke-2</text>
               </g>
 
-              <!-- Rain Drops Outside Canopy -->
+              <!-- Rain Drops -->
               <g id="rainDrops" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" opacity="0.65">
                 <line id="rainLeft1" x1="55" y1="90" x2="51" y2="108" />
                 <line id="rainLeft2" x1="45" y1="145" x2="41" y2="163" />
@@ -287,43 +354,28 @@
 
               <!-- Dynamic Umbrella Group -->
               <g id="umbrellaGroup" filter="url(#softShadow)">
-                <!-- Central Shaft / Pole -->
                 <line id="umbrellaShaft" x1="220" y1="45" x2="220" y2="215" stroke="#334155" stroke-width="4" stroke-linecap="round" />
-                
-                <!-- Dynamic Handle (Straight / Wood / J-Hook / EVA / Pedal) -->
                 <path id="umbrellaHandle" d="M 220 212 L 220 232" stroke="#0f172a" stroke-width="7" stroke-linecap="round" fill="none" />
-                
-                <!-- Ferrule / Top Tip -->
                 <line id="umbrellaTip" x1="220" y1="32" x2="220" y2="48" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round" />
 
-                <!-- Main Canopy Dome -->
                 <path id="canopyMain" class="umbrella-transition" d="M 70 115 Q 220 28 370 115 Q 295 104 220 115 Q 145 104 70 115 Z" fill="url(#canopyGrad)" />
-                
-                <!-- Center Panel Highlight -->
                 <path id="canopyCenter" class="umbrella-transition" d="M 162 111 Q 220 28 278 111 Q 220 105 162 111 Z" fill="url(#canopyCenterGrad)" opacity="0.85" />
-
-                <!-- Double Rib / Fiber Visual Indicator (Shown for Golf 30" variants) -->
                 <path id="doubleRibIndicator" class="umbrella-transition opacity-0" d="M 220 55 Q 152 80 86 113 M 220 55 Q 288 80 354 113" fill="none" stroke="#93c5fd" stroke-width="1.8" stroke-dasharray="4 3" />
-
-                <!-- Rib Highlight Line (Left Slope) -->
                 <path id="ribHighlight" class="umbrella-transition" d="M 220 46 Q 142 74 70 115" fill="none" stroke="#fbbf24" stroke-width="3.8" stroke-linecap="round" />
                 
-                <!-- Rib Dimension Callout Badge -->
                 <g id="ribCallout" class="umbrella-transition" transform="translate(120, 62)">
-                  <rect x="-58" y="-14" width="116" height="24" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5" />
+                  <rect x="-62" y="-14" width="124" height="24" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5" />
                   <text id="ribCalloutText" x="0" y="2" fill="#92400e" font-size="10.5" font-weight="800" text-anchor="middle">Jari-jari: 28" (71 cm)</text>
                 </g>
 
-                <!-- Diameter Dimension Arrow Line -->
                 <g id="diameterDimension" class="umbrella-transition">
-                  <line id="dimLineLeft" x1="70" y1="118" x2="70" y2="142" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3 2" />
-                  <line id="dimLineRight" x1="370" y1="118" x2="370" y2="142" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3 2" />
-                  <line id="dimArrow" x1="73" y1="136" x2="367" y2="136" stroke="#2563eb" stroke-width="2" />
-                  <polygon id="arrowHeadL" points="70,136 78,132 78,140" fill="#2563eb" />
-                  <polygon id="arrowHeadR" points="370,136 362,132 362,140" fill="#2563eb" />
+                  <line id="dimLineLeft" x1="70" y1="118" x2="70" y2="142" stroke="#E60000" stroke-width="1.2" stroke-dasharray="3 2" />
+                  <line id="dimLineRight" x1="370" y1="118" x2="370" y2="142" stroke="#E60000" stroke-width="1.2" stroke-dasharray="3 2" />
+                  <line id="dimArrow" x1="73" y1="136" x2="367" y2="136" stroke="#E60000" stroke-width="2" />
+                  <polygon id="arrowHeadL" points="70,136 78,132 78,140" fill="#E60000" />
+                  <polygon id="arrowHeadR" points="370,136 362,132 362,140" fill="#E60000" />
                   
-                  <!-- Diameter Pill Label -->
-                  <rect x="144" y="124" width="152" height="24" rx="12" fill="#1e40af" />
+                  <rect x="140" y="124" width="160" height="24" rx="12" fill="#991B1B" />
                   <text id="diameterCalloutText" x="220" y="139.5" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">Diameter: ± 120 – 125 cm</text>
                 </g>
               </g>
@@ -334,11 +386,11 @@
           <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 pt-3 border-t border-slate-200/80 text-[11px] sm:text-xs text-slate-600">
             <div class="flex items-center gap-1.5">
               <span class="w-3.5 h-1 rounded-full bg-amber-400 inline-block"></span>
-              <span><strong>Kuning:</strong> Panjang Jari-Jari</span>
+              <span id="legendYellow"><strong>Kuning:</strong> Panjang Jari-Jari</span>
             </div>
             <div class="flex items-center gap-1.5">
-              <span class="w-3.5 h-1 rounded-full bg-blue-600 inline-block"></span>
-              <span><strong>Biru:</strong> Lebar Diameter Terbuka</span>
+              <span class="w-3.5 h-1 rounded-full bg-[#E60000] inline-block"></span>
+              <span id="legendBlue"><strong>Merah:</strong> Lebar Diameter Terbuka</span>
             </div>
           </div>
         </div>
@@ -346,7 +398,7 @@
         <!-- Right/Bottom: Detailed Specs & Custom Configurator Card (5 cols) -->
         <div class="lg:col-span-5 p-5 sm:p-8 flex flex-col justify-between bg-white">
           <div>
-            <div class="flex items-center gap-2 text-[11px] sm:text-xs font-bold text-blue-600 uppercase tracking-wider mb-1">
+            <div class="flex items-center gap-2 text-[11px] sm:text-xs font-bold text-[#E60000] uppercase tracking-wider mb-1">
               <span id="specCategory">Kategori 4 dari 5</span>
             </div>
             <h2 id="specTitle" class="font-display text-xl sm:text-3xl font-extrabold text-slate-900 mb-2 leading-tight">
@@ -359,59 +411,53 @@
             <!-- 4 Key Metrics Grid -->
             <div class="grid grid-cols-2 gap-2.5 sm:gap-3 mb-5">
               <div class="p-3 sm:p-3.5 rounded-2xl bg-amber-50/80 border border-amber-200/80">
-                <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide text-amber-800 block mb-0.5">Panjang Jari-Jari</span>
+                <span id="lblMetricRib" class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide text-amber-800 block mb-0.5">Panjang Jari-Jari</span>
                 <span id="metricRibIn" class="font-display text-base sm:text-xl font-extrabold text-slate-900 block">28 inci</span>
                 <span id="metricRibCm" class="text-[11px] sm:text-xs font-medium text-amber-900/80">± 71 cm (1 sisi)</span>
               </div>
 
-              <div class="p-3 sm:p-3.5 rounded-2xl bg-blue-50/80 border border-blue-200/80">
-                <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide text-blue-800 block mb-0.5">Diameter Terbuka</span>
-                <span id="metricDiameter" class="font-display text-base sm:text-xl font-extrabold text-blue-700 block">± 120–125 cm</span>
-                <span class="text-[11px] sm:text-xs font-medium text-blue-900/80">Bentangan asli</span>
+              <div class="p-3 sm:p-3.5 rounded-2xl bg-red-50/80 border border-red-200/80">
+                <span id="lblMetricDiameter" class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide text-red-800 block mb-0.5">Diameter Terbuka</span>
+                <span id="metricDiameter" class="font-display text-base sm:text-xl font-extrabold text-[#E60000] block">± 120–125 cm</span>
+                <span id="lblMetricDiameterSub" class="text-[11px] sm:text-xs font-medium text-red-950/75">Bentangan asli</span>
               </div>
 
               <div class="p-3 sm:p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80">
-                <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide text-slate-500 block mb-0.5">Kapasitas Teduh</span>
+                <span id="lblMetricCapacity" class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide text-slate-500 block mb-0.5">Kapasitas Teduh</span>
                 <span id="metricCapacity" class="font-display text-sm sm:text-base font-bold text-slate-800 block">Muat 2 Orang</span>
                 <span id="metricCapacityNote" class="text-[11px] text-slate-500">Bahu terlindungi</span>
               </div>
 
               <div class="p-3 sm:p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80">
-                <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide text-slate-500 block mb-0.5">Mekanisme / Rangka</span>
+                <span id="lblMetricMech" class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wide text-slate-500 block mb-0.5">Mekanisme / Rangka</span>
                 <span id="metricMechanism" class="font-display text-sm sm:text-base font-bold text-slate-800 block">Auto Open</span>
                 <span id="metricFoldLength" class="text-[11px] text-slate-500">Tombol otomatis</span>
               </div>
             </div>
 
-            <!-- SPECIAL CUSTOMIZER FOR GOLF 30 INCI (Shown automatically when Golf 30" is selected) -->
+            <!-- SPECIAL CUSTOMIZER FOR GOLF 30 INCI -->
             <div id="golf30Customizer" class="hidden mb-5 rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50/70 border border-amber-300/80 p-4 animate-fade-down">
               <div class="flex items-center justify-between gap-2 mb-2.5">
                 <span class="text-xs font-extrabold uppercase tracking-wider text-amber-900 flex items-center gap-1.5">
                   <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
                   </svg>
-                  Opsi Custom Golf 30 Inci
+                  <span id="golfCustomTitle">Opsi Custom Golf 30 Inci</span>
                 </span>
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-200/80 text-amber-900">Bisa Request</span>
+                <span id="golfCustomBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-200/80 text-amber-900">Bisa Request</span>
               </div>
 
-              <!-- Option 1: Rangka / Ruji & Mekanisme -->
               <div class="mb-3">
-                <label class="block text-[11px] font-bold text-slate-700 mb-1.5">1. Pilihan Ruji / Rangka &amp; Bukaan:</label>
-                <div id="golfRibOptions" class="grid grid-cols-2 gap-1.5">
-                  <!-- Populated by JS -->
-                </div>
+                <label id="golfRibLabel" class="block text-[11px] font-bold text-slate-700 mb-1.5">1. Pilihan Ruji / Rangka &amp; Bukaan:</label>
+                <div id="golfRibOptions" class="grid grid-cols-2 gap-1.5"></div>
               </div>
 
-              <!-- Option 2: Pilihan Handel / Gagang -->
               <div>
                 <div class="flex items-center justify-between mb-1.5">
-                  <label class="block text-[11px] font-bold text-slate-700">2. Pilihan Handel / Gagang:</label>
-                  <span class="text-[10px] text-amber-800 font-medium">Standar: Kayu Lurus</span>
+                  <label id="golfHandleLabel" class="block text-[11px] font-bold text-slate-700">2. Pilihan Handel / Gagang:</label>
+                  <span id="golfHandleDefaultHint" class="text-[10px] text-amber-800 font-medium">Standar: Kayu Lurus</span>
                 </div>
-                <div id="golfHandleOptions" class="grid grid-cols-2 gap-1.5">
-                  <!-- Populated by JS -->
-                </div>
+                <div id="golfHandleOptions" class="grid grid-cols-2 gap-1.5"></div>
                 <p id="evaNoteHint" class="hidden text-[11px] text-amber-800 mt-1.5 bg-white/80 px-2.5 py-1.5 rounded-lg border border-amber-200">
                   *Catatan: Gagang <strong>Spon EVA</strong> tersedia khusus untuk varian bukaan <strong>Otomatis</strong>.
                 </p>
@@ -420,22 +466,20 @@
 
             <!-- Ideal Use Cases -->
             <div class="bg-slate-50 rounded-2xl p-3.5 sm:p-4 border border-slate-200/70 mb-5">
-              <h3 class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Cocok Digunakan Untuk:</h3>
-              <ul id="specUseCases" class="space-y-1.5 text-xs sm:text-sm text-slate-600">
-                <!-- Populated by JS -->
-              </ul>
+              <h3 id="useCasesTitle" class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Cocok Digunakan Untuk:</h3>
+              <ul id="specUseCases" class="space-y-1.5 text-xs sm:text-sm text-slate-600"></ul>
             </div>
           </div>
 
           <!-- Action CTA -->
           <div class="pt-1">
-            <a id="ctaOrderBtn" href="#konsultasi" class="w-full flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold py-3.5 px-5 rounded-2xl transition-all shadow-md shadow-blue-600/20 active:scale-[0.98]">
-              <span>Minta Mockup Desain Ukuran Ini</span>
+            <a id="ctaOrderBtn" href="#konsultasi" class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-[#E60000] to-[#B91C1C] hover:from-[#CC0000] hover:to-[#991B1B] text-white text-sm font-semibold py-3.5 px-5 rounded-2xl transition-all shadow-md shadow-[#E60000]/25 active:scale-[0.98]">
+              <span id="ctaOrderText">Minta Mockup Desain Ukuran Ini</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </a>
-            <p class="text-[11px] text-center text-slate-400 mt-2">
+            <p id="ctaSubNote" class="text-[11px] text-center text-slate-400 mt-2">
               Gratis simulasi desain &amp; penempatan logo sebelum deal.
             </p>
           </div>
@@ -445,161 +489,247 @@
     </div>
   </main>
 
-  <!-- Educational Section: Mengapa Angka Inci Berbeda dengan Diameter? -->
+  <!-- Educational Section -->
   <section id="edukasi-inci" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20">
     <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
-      <span class="text-xs font-bold uppercase tracking-wider text-blue-600 block mb-1.5">Cara Membaca Spesifikasi Pabrik</span>
-      <h2 class="font-display text-xl sm:text-3xl font-extrabold text-slate-900 mb-2.5">
+      <span id="eduTag" class="text-xs font-bold uppercase tracking-wider text-red-400 block mb-1.5">Cara Membaca Spesifikasi Pabrik</span>
+      <h2 id="eduTitle" class="font-display text-xl sm:text-3xl font-extrabold text-white mb-2.5">
         Kenapa "28 Inci" Lebarnya Bisa 125 cm?
       </h2>
-      <p class="text-slate-600 text-xs sm:text-base">
+      <p id="eduDesc" class="text-slate-300 text-xs sm:text-base">
         Banyak pembeli sempat ragu karena mengira 28 inci (71 cm) itu sempit. Berikut cara mengukur yang dipakai di seluruh industri payung:
       </p>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
-      <div class="bg-white p-5 sm:p-6 rounded-2xl sm:rounded-3xl border border-slate-200/80 shadow-2xs">
-        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center font-display font-extrabold text-base sm:text-lg mb-3.5">
-          1
-        </div>
-        <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1.5">Angka Inci = 1 Sisi Jari-Jari</h3>
-        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+      <div class="bg-white text-slate-800 p-5 sm:p-6 rounded-2xl sm:rounded-3xl border border-slate-700/30 shadow-xl shadow-black/30">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center font-display font-extrabold text-base sm:text-lg mb-3.5">1</div>
+        <h3 id="eduCard1Title" class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1.5">Angka Inci = 1 Sisi Jari-Jari</h3>
+        <p id="eduCard1Desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed">
           Ukuran <strong>24", 26", 28", atau 30"</strong> diukur dari ujung atas payung mengikuti lengkungan kawat jari-jari hingga ke satu tepi kain (hanya setengah bentangan).
         </p>
       </div>
 
-      <div class="bg-white p-5 sm:p-6 rounded-2xl sm:rounded-3xl border border-slate-200/80 shadow-2xs">
-        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center font-display font-extrabold text-base sm:text-lg mb-3.5">
-          2
-        </div>
-        <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1.5">Diameter = Bentangan Penuh</h3>
-        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+      <div class="bg-white text-slate-800 p-5 sm:p-6 rounded-2xl sm:rounded-3xl border border-slate-700/30 shadow-xl shadow-black/30">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-red-100 text-[#E60000] flex items-center justify-center font-display font-extrabold text-base sm:text-lg mb-3.5">2</div>
+        <h3 id="eduCard2Title" class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1.5">Diameter = Bentangan Penuh</h3>
+        <p id="eduCard2Desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed">
           Saat dibuka penuh, dua sisi jari-jari (kiri dan kanan) membentuk kubah lingkaran penuh. Maka payung <strong>28 inci (71 cm)</strong> menghasilkan lebar bentangan <strong>120 – 125 cm</strong>.
         </p>
       </div>
 
-      <div class="bg-white p-5 sm:p-6 rounded-2xl sm:rounded-3xl border border-slate-200/80 shadow-2xs">
-        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-display font-extrabold text-base sm:text-lg mb-3.5">
-          3
-        </div>
-        <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1.5">Patokan Cepat Memilih</h3>
-        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+      <div class="bg-white text-slate-800 p-5 sm:p-6 rounded-2xl sm:rounded-3xl border border-slate-700/30 shadow-xl shadow-black/30">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-display font-extrabold text-base sm:text-lg mb-3.5">3</div>
+        <h3 id="eduCard3Title" class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1.5">Patokan Cepat Memilih</h3>
+        <p id="eduCard3Desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed">
           Praktis masuk tas? Pilih <strong>Payung Lipat</strong>. Harian/event umum? Pilih <strong>Standar 24"</strong> atau <strong>26"</strong>. Hadiah VIP &amp; muat 2 orang? Pilih <strong>Semi Golf 28"</strong> atau <strong>Golf 30"</strong>.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- Quick Comparison Table Section (Mobile Cards + Desktop Table) -->
-  <section id="tabel-perbandingan" class="bg-white border-y border-slate-200/80 py-12 sm:py-20">
+  <!-- Quick Comparison Table Section -->
+  <section id="tabel-perbandingan" class="bg-gradient-to-b from-[#0B0F19] via-[#111827] to-[#0B0F19] border-y border-slate-800 py-12 sm:py-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6 sm:mb-8">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-blue-600 block mb-1">Ringkasan Spesifikasi</span>
-          <h2 class="font-display text-xl sm:text-3xl font-extrabold text-slate-900">
+          <span id="tableTag" class="text-xs font-bold uppercase tracking-wider text-red-400 block mb-1">Ringkasan Spesifikasi</span>
+          <h2 id="tableTitle" class="font-display text-xl sm:text-3xl font-extrabold text-white">
             Perbandingan 5 Ukuran Payung
           </h2>
         </div>
-        <p class="text-xs text-slate-500">Ketuk salah satu ukuran untuk melihat visualisasinya di atas.</p>
+        <p id="tableHint" class="text-xs text-slate-400">Ketuk salah satu ukuran untuk melihat visualisasinya di atas.</p>
       </div>
 
-      <!-- Mobile Stacked Cards (Visible on < md) -->
-      <div id="mobileComparisonCards" class="grid grid-cols-1 gap-3 md:hidden">
-        <!-- Populated by JS -->
-      </div>
+      <!-- Mobile Stacked Cards -->
+      <div id="mobileComparisonCards" class="grid grid-cols-1 gap-3 md:hidden"></div>
 
-      <!-- Desktop Table (Visible on >= md) -->
-      <div class="hidden md:block overflow-x-auto rounded-2xl border border-slate-200 shadow-2xs">
+      <!-- Desktop Table -->
+      <div class="hidden md:block overflow-x-auto rounded-2xl border border-slate-700/40 bg-white text-slate-800 shadow-2xl shadow-black/40">
         <table class="w-full text-left border-collapse">
           <thead>
-            <tr class="bg-slate-900 text-white text-xs uppercase tracking-wider">
-              <th class="py-4 px-5 font-semibold">Jenis &amp; Ukuran</th>
-              <th class="py-4 px-5 font-semibold">Panjang Jari-Jari</th>
-              <th class="py-4 px-5 font-semibold">Diameter Terbuka</th>
-              <th class="py-4 px-5 font-semibold">Varian Rangka &amp; Fitur</th>
-              <th class="py-4 px-5 font-semibold">Kapasitas</th>
+            <tr class="bg-gradient-to-r from-[#111827] to-[#1F2937] text-white text-xs uppercase tracking-wider">
+              <th id="thType" class="py-4 px-5 font-semibold">Jenis &amp; Ukuran</th>
+              <th id="thRib" class="py-4 px-5 font-semibold">Panjang Jari-Jari</th>
+              <th id="thDia" class="py-4 px-5 font-semibold">Diameter Terbuka</th>
+              <th id="thFeat" class="py-4 px-5 font-semibold">Varian Rangka &amp; Fitur</th>
+              <th id="thCap" class="py-4 px-5 font-semibold">Kapasitas</th>
             </tr>
           </thead>
-          <tbody id="comparisonTableBody" class="divide-y divide-slate-200 text-sm">
-            <!-- Populated by JS -->
-          </tbody>
+          <tbody id="comparisonTableBody" class="divide-y divide-slate-200 text-sm"></tbody>
         </table>
       </div>
     </div>
   </section>
 
+  <!-- Fabric Color Catalog (Polos & Lapis Silver Anti-UV) -->
+  <section id="katalog-warna" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+      <div>
+        <span id="colorTag" class="text-xs font-bold uppercase tracking-wider text-red-400 block mb-1">Katalog Sampel Kain</span>
+        <h2 id="colorTitle" class="font-display text-xl sm:text-3xl font-extrabold text-white">
+          Pilihan Warna Kain Payung (46 Varian)
+        </h2>
+        <p id="colorSubtitle" class="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">
+          Tersedia bahan kain polos standar (36 warna) maupun kain berlapis Silver Anti-UV (10 warna) yang dapat dipasang bolak-balik.
+        </p>
+      </div>
+
+      <!-- Selected Color Badge Indicator -->
+      <div id="selectedColorStatus" class="hidden items-center gap-2.5 bg-white border border-red-300 px-3.5 py-2 rounded-xl text-xs shadow-lg">
+        <span id="selectedColorDot" class="w-4 h-4 rounded-md border border-slate-300 shrink-0"></span>
+        <span id="selectedColorText" class="font-semibold text-slate-900"></span>
+        <button type="button" onclick="clearSelectedColor()" class="text-[#E60000] hover:text-red-800 font-bold ml-1" title="Hapus pilihan warna">✕</button>
+      </div>
+    </div>
+
+    <!-- Filter Tabs & Search Bar -->
+    <div class="bg-white text-slate-800 rounded-2xl sm:rounded-3xl border border-slate-700/40 shadow-2xl shadow-black/45 overflow-hidden">
+      <div class="p-4 sm:p-5 bg-slate-50/90 border-b border-slate-200 flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <!-- Category Tabs -->
+        <div class="flex flex-wrap gap-2">
+          <button type="button" class="color-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold transition-all bg-[#E60000] text-white shadow-2xs" data-filter="all" id="tabColorAll">
+            Semua Warna (46)
+          </button>
+          <button type="button" class="color-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold transition-all bg-white text-slate-700 border border-slate-200 hover:bg-slate-100" data-filter="polos" id="tabColorPolos">
+            Tanpa Lapisan Silver (36)
+          </button>
+          <button type="button" class="color-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold transition-all bg-white text-slate-700 border border-slate-200 hover:bg-slate-100" data-filter="silver" id="tabColorSilver">
+            Lapis Silver Anti-UV (10)
+          </button>
+        </div>
+
+        <!-- Search Input -->
+        <div class="relative w-full md:w-72">
+          <input type="text" id="colorSearchInput" placeholder="Cari kode (misal: 234) atau warna..." class="w-full rounded-xl border border-slate-300 bg-white pl-9 pr-3.5 py-2 text-xs sm:text-sm text-slate-800 focus:border-[#E60000] focus:outline-none" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Dynamic Info Banner for Fabric Type -->
+      <div id="colorInfoBanner" class="px-4 sm:px-6 py-3.5 bg-red-50/70 border-b border-red-100 text-xs sm:text-sm text-slate-700 leading-relaxed"></div>
+
+      <!-- Reversible Silver Position Selector -->
+      <div id="silverPositionBar" class="hidden px-4 sm:px-6 py-3 bg-amber-50/80 border-b border-amber-200/80 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span id="silverPosLabel" class="font-bold text-amber-900">Posisi Lapisan Silver Anti-UV:</span>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="setSilverSide('color-top')" id="btnSideColorTop" class="px-3 py-1.5 rounded-lg font-semibold border transition-all bg-amber-600 text-white border-amber-600">
+            Warna di Atas &amp; Silver di Bawah
+          </button>
+          <button type="button" onclick="setSilverSide('silver-top')" id="btnSideSilverTop" class="px-3 py-1.5 rounded-lg font-semibold border transition-all bg-white text-slate-700 border-amber-300 hover:bg-amber-100/50">
+            Silver di Atas &amp; Warna di Bawah
+          </button>
+        </div>
+      </div>
+
+      <!-- Color Catalog Table (Responsive: Zero Horizontal Overflow on Mobile) -->
+      <div class="overflow-x-auto max-h-[540px] overflow-y-auto">
+        <table class="w-full text-left border-collapse">
+          <thead class="sticky top-0 z-10 bg-slate-900 text-white text-[11px] sm:text-xs uppercase tracking-wider">
+            <tr>
+              <th class="hidden sm:table-cell py-3.5 px-4 font-semibold w-12">No</th>
+              <th id="thColorSample" class="py-3 px-3 sm:py-3.5 sm:px-4 font-semibold w-20 sm:w-28">Sampel</th>
+              <th id="thColorCode" class="py-3 px-2.5 sm:py-3.5 sm:px-4 font-semibold w-20 sm:w-28">Kode</th>
+              <th id="thColorName" class="py-3 px-2.5 sm:py-3.5 sm:px-4 font-semibold">Nama Warna</th>
+              <th id="thColorLayer" class="hidden md:table-cell py-3.5 px-4 font-semibold w-44">Jenis Lapisan</th>
+              <th id="thColorAction" class="py-3 px-3 sm:py-3.5 sm:px-4 font-semibold w-24 sm:w-32 text-right">Pilih</th>
+            </tr>
+          </thead>
+          <tbody id="colorCatalogBody" class="divide-y divide-slate-200 text-xs sm:text-sm"></tbody>
+        </table>
+        <div id="colorEmptyState" class="hidden py-10 px-4 text-center text-xs sm:text-sm text-slate-500">
+          Tidak ada warna atau kode kain yang sesuai dengan pencarian.
+        </div>
+      </div>
+
+      <div class="px-4 sm:px-6 py-3 bg-slate-50 border-t border-slate-200 text-[11px] text-slate-500 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+        <span id="colorDisclaimer">*Tampilan warna digital adalah pendekatan dari sampel kain asli dan dapat sedikit berbeda pada tiap layar.</span>
+        <span id="colorCountInfo" class="font-semibold text-slate-600">Menampilkan 46 warna</span>
+      </div>
+    </div>
+  </section>
+
   <!-- Consultation & Free Mockup Form Section -->
-  <section id="konsultasi" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20">
-    <div class="bg-gradient-to-br from-blue-600 to-blue-800 rounded-2xl sm:rounded-3xl p-5 sm:p-10 lg:p-12 text-white shadow-xl shadow-blue-900/15">
+  <section id="konsultasi" class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-16">
+    <div class="bg-gradient-to-br from-[#7F1D1D] via-[#1E1B24] to-[#111827] border border-red-900/50 rounded-2xl sm:rounded-3xl p-5 sm:p-10 lg:p-12 text-white shadow-2xl shadow-black/50">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-8 items-center">
         
         <div class="lg:col-span-6">
-          <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-blue-100 text-[11px] sm:text-xs font-semibold mb-3 sm:mb-4">
-            Alat Promosi Bali • Sejak 2011
+          <span class="inline-block px-3 py-1 rounded-full bg-[#E60000]/25 border border-[#E60000]/40 text-red-100 text-[11px] sm:text-xs font-semibold mb-3 sm:mb-4">
+            Alat Promosi Bali • Since 2011
           </span>
-          <h2 class="font-display text-2xl sm:text-4xl font-extrabold leading-tight mb-3 sm:mb-4">
-            Sudah Menemukan Ukuran yang Pas?
+          <h2 id="consultTitle" class="font-display text-2xl sm:text-4xl font-extrabold leading-tight mb-3 sm:mb-4">
+            Sudah Menemukan Ukuran &amp; Warna yang Pas?
           </h2>
-          <p class="text-blue-100 text-xs sm:text-base leading-relaxed mb-5 sm:mb-6">
+          <p id="consultDesc" class="text-slate-200 text-xs sm:text-base leading-relaxed mb-5 sm:mb-6">
             Kirimkan logo perusahaan atau acara Bapak/Ibu. Tim desain kami akan membuatkan <strong>mockup digital gratis</strong> di atas payung pilihan beserta estimasi harga terbaiknya—tanpa komitmen order di awal.
           </p>
-          <div class="space-y-2 text-xs sm:text-sm text-blue-100">
+          <div class="space-y-2 text-xs sm:text-sm text-slate-100">
             <div class="flex items-center gap-2.5">
               <svg class="w-4 h-4 sm:w-5 sm:h-5 text-amber-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
               </svg>
-              <span>Desain &amp; mockup digital <strong>100% Gratis</strong> sebelum deal</span>
+              <span id="consultPoint1">Desain &amp; mockup digital <strong>100% Gratis</strong> sebelum deal</span>
             </div>
             <div class="flex items-center gap-2.5">
               <svg class="w-4 h-4 sm:w-5 sm:h-5 text-amber-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
               </svg>
-              <span>Cetak sablon tajam &amp; awet untuk perusahaan, hotel, &amp; instansi</span>
+              <span id="consultPoint2">Cetak sablon tajam &amp; awet untuk perusahaan, hotel, &amp; instansi</span>
             </div>
             <div class="flex items-center gap-2.5">
               <svg class="w-4 h-4 sm:w-5 sm:h-5 text-amber-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
               </svg>
-              <span>Workshop &amp; gudang langsung di Denpasar, Bali</span>
+              <span id="consultPoint3">Workshop &amp; gudang langsung di Denpasar, Bali</span>
             </div>
           </div>
         </div>
 
         <!-- Quick Inquiry Generator Card -->
-        <div class="lg:col-span-6 bg-white text-slate-800 rounded-2xl p-5 sm:p-6 shadow-lg">
-          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1">Siapkan Pesan Konsultasi Cepat</h3>
-          <p class="text-xs text-slate-500 mb-4">Otomatis menyesuaikan ukuran &amp; opsi custom yang Bapak/Ibu pilih di atas:</p>
+        <div class="lg:col-span-6 bg-white text-slate-800 rounded-2xl p-5 sm:p-6 shadow-2xl shadow-black/40">
+          <h3 id="formBoxTitle" class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1">Siapkan Pesan Konsultasi Cepat</h3>
+          <p id="formBoxSub" class="text-xs text-slate-500 mb-4">Otomatis menyesuaikan ukuran, opsi custom, &amp; warna kain yang dipilih di atas:</p>
 
           <form id="inquiryForm" class="space-y-3.5">
-            <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Ukuran Payung Pilihan</label>
-              <select id="formSizeSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-800 focus:border-blue-600 focus:bg-white focus:outline-none">
-                <!-- Populated by JS -->
-              </select>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label id="lblFormSize" class="block text-xs font-semibold text-slate-700 mb-1">Ukuran Payung Pilihan</label>
+                <select id="formSizeSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-xs sm:text-sm font-medium text-slate-800 focus:border-[#E60000] focus:bg-white focus:outline-none"></select>
+              </div>
+              <div>
+                <label id="lblFormColor" class="block text-xs font-semibold text-slate-700 mb-1">Warna Kain Pilihan</label>
+                <select id="formColorSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-xs sm:text-sm font-medium text-slate-800 focus:border-[#E60000] focus:bg-white focus:outline-none"></select>
+              </div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label class="block text-xs font-semibold text-slate-700 mb-1">Estimasi Jumlah (Pcs)</label>
-                <input type="number" id="formQty" placeholder="Contoh: 100" min="10" value="100" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-800 focus:border-blue-600 focus:bg-white focus:outline-none" />
+                <label id="lblFormQty" class="block text-xs font-semibold text-slate-700 mb-1">Estimasi Jumlah (Pcs)</label>
+                <input type="number" id="formQty" placeholder="Contoh: 100" min="10" value="100" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-800 focus:border-[#E60000] focus:bg-white focus:outline-none" />
               </div>
               <div>
-                <label class="block text-xs font-semibold text-slate-700 mb-1">Nama / Instansi</label>
-                <input type="text" id="formName" placeholder="Nama Bapak/Ibu" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-800 focus:border-blue-600 focus:bg-white focus:outline-none" />
+                <label id="lblFormName" class="block text-xs font-semibold text-slate-700 mb-1">Nama / Instansi</label>
+                <input type="text" id="formName" placeholder="Nama Bapak/Ibu" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-800 focus:border-[#E60000] focus:bg-white focus:outline-none" />
               </div>
             </div>
 
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Preview Pesan Siap Kirim</label>
+              <label id="lblFormPreview" class="block text-xs font-semibold text-slate-700 mb-1">Preview Pesan Siap Kirim</label>
               <textarea id="generatedMessage" rows="3" readonly class="w-full rounded-xl border border-slate-200 bg-slate-100 p-3 text-xs text-slate-700 leading-relaxed focus:outline-none"></textarea>
             </div>
 
-            <div class="pt-1">
-              <button type="button" id="copyMsgBtn" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold py-3.5 px-4 rounded-xl transition-all active:scale-95">
+            <div class="pt-1 flex flex-col sm:flex-row gap-2">
+              <a id="waDirectBtn" href="https://wa.me/6281337070502" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold py-3.5 px-4 rounded-xl transition-all active:scale-95">
+                <span id="waDirectText">Kirim via WhatsApp</span>
+              </a>
+              <button type="button" id="copyMsgBtn" class="sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold py-3.5 px-4 rounded-xl transition-all active:scale-95">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 0 002 2z" />
                 </svg>
-                <span id="copyBtnText">Salin Teks Pesan</span>
+                <span id="copyBtnText">Salin Teks</span>
               </button>
             </div>
           </form>
@@ -610,26 +740,26 @@
   </section>
 
   <!-- Sticky Bottom Quick Bar on Mobile -->
-  <div class="fixed bottom-0 inset-x-0 z-30 sm:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 px-4 py-2.5 flex items-center justify-between gap-3 shadow-[0_-4px_12px_rgba(15,23,42,0.06)]">
+  <div class="fixed bottom-0 inset-x-0 z-30 sm:hidden bg-[#111827]/95 backdrop-blur-md border-t border-slate-800 px-4 py-2.5 flex items-center justify-between gap-3 shadow-[0_-4px_16px_rgba(0,0,0,0.45)]">
     <div class="min-w-0">
-      <span class="text-[10px] font-semibold text-slate-400 uppercase block leading-tight">Ukuran Dipilih:</span>
-      <span id="mobileStickyTitle" class="text-xs font-extrabold text-slate-900 truncate block">Semi Golf 28" (120–125 cm)</span>
+      <span id="stickyLabel" class="text-[10px] font-semibold text-slate-400 uppercase block leading-tight">Pilihan Anda:</span>
+      <span id="mobileStickyTitle" class="text-xs font-extrabold text-white truncate block">Semi Golf 28" (120–125 cm)</span>
     </div>
-    <a href="#konsultasi" class="shrink-0 bg-blue-600 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm active:scale-95">
+    <a href="#konsultasi" id="stickyCtaBtn" class="shrink-0 bg-[#E60000] text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm active:scale-95">
       Minta Mockup
     </a>
   </div>
 
   <!-- Footer -->
-  <footer class="bg-slate-900 text-slate-400 py-8 sm:py-10 border-t border-slate-800">
+  <footer class="bg-[#090D16] text-slate-400 py-8 sm:py-10 border-t-2 border-[#E60000]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
       <div class="text-center sm:text-left">
         <p class="font-display font-bold text-white text-sm mb-1">PayungHujan.com — Alat Promosi Bali</p>
-        <p>Jl. Pulau Batanta No. 6, Denpasar, Bali • Spesialis Souvenir &amp; Payung Promosi Custom</p>
+        <p id="footerAddr">Jl. Pulau Batanta No. 6, Denpasar, Bali • Spesialis Souvenir &amp; Payung Promosi Custom</p>
       </div>
       <div class="text-center sm:text-right">
-        <p>Panduan Visual Ukuran Payung Promosi</p>
-        <p class="text-slate-500 mt-0.5">Ukuran &amp; diameter merupakan estimasi standar pabrik (± 1–2 cm)</p>
+        <p id="footerSub1">Panduan Visual Ukuran &amp; Katalog Warna Payung Promosi</p>
+        <p id="footerSub2" class="text-slate-500 mt-0.5">Ukuran &amp; diameter merupakan estimasi standar pabrik (± 1–2 cm)</p>
       </div>
     </div>
   </footer>
@@ -643,168 +773,505 @@
   </div>
 
   <script>
-    // Data 5 Kategori Utama Payung Hujan Promosi
+    // ==========================================
+    // 1. TRANSLATION DICTIONARY (ID & EN)
+    // ==========================================
+    const i18n = {
+      id: {
+        pageTitle: 'Panduan Ukuran & Katalog Warna Kain Payung | ukuran.payunghujan.com',
+        navSimulasi: 'Simulasi Ukuran',
+        navEdukasi: 'Arti Angka Inci',
+        navTabel: 'Tabel Ukuran',
+        navWarna: 'Pilihan Warna Kain',
+        headerCtaText: 'Mockup Gratis',
+        mobNav1: '1. Simulasi Skala Ukuran',
+        mobNav2: '2. Kenapa 28" Lebarnya 125 cm?',
+        mobNav3: '3. Tabel Perbandingan Ukuran',
+        mobNav4: '4. Katalog 46 Warna Kain',
+        mobNav5: '5. Tanya Harga & Mockup Gratis',
+        mobNav5Badge: 'Gratis',
+        heroBadge: 'Panduan Visual Ukuran & Warna Sebelum Memesan Souvenir',
+        heroTitle: 'Jangan Salah Pilih Ukuran! Lihat <span class="text-amber-400">Bentangan Asli Payung</span> Secara Visual.',
+        heroDesc: 'Banyak yang mengira <strong>"Payung 28 inci"</strong> lebarnya cuma 71 cm. Padahal, angka inci pada payung adalah <strong>panjang 1 sisi jari-jarinya</strong>. Ketuk ukuran di bawah atau cek katalog warna kain kami.',
+        heroBtnSize: 'Simulasi Ukuran',
+        heroBtnColor: 'Lihat 46 Warna Kain',
+        step1Label: 'Ketuk Ukuran Payung:',
+        compareToggleLabel: 'Bandingkan bayangan dgn <strong>Standar 24"</strong>',
+        humanScaleLabel: 'Skala Manusia (±170 cm)',
+        rulerCenterLabel: '0 (Pusat)',
+        ghostLabelText: 'Standar 24" (105 cm)',
+        person1Label: '1 Orang',
+        legendYellow: '<strong>Kuning:</strong> Panjang Jari-Jari',
+        legendBlue: '<strong>Merah:</strong> Lebar Diameter Terbuka',
+        lblMetricRib: 'Panjang Jari-Jari',
+        lblMetricDiameter: 'Diameter Terbuka',
+        lblMetricDiameterSub: 'Bentangan asli',
+        lblMetricCapacity: 'Kapasitas Teduh',
+        lblMetricMech: 'Mekanisme / Rangka',
+        golfCustomTitle: 'Opsi Custom Golf 30 Inci',
+        golfCustomBadge: 'Bisa Request',
+        golfRibLabel: '1. Pilihan Ruji / Rangka & Bukaan:',
+        golfHandleLabel: '2. Pilihan Handel / Gagang:',
+        golfHandleDefaultHint: 'Standar: Kayu Lurus',
+        evaNoteHint: '*Catatan: Gagang <strong>Spon EVA</strong> tersedia khusus untuk varian bukaan <strong>Otomatis</strong>.',
+        useCasesTitle: 'Cocok Digunakan Untuk:',
+        ctaOrderText: 'Minta Mockup Desain Ukuran Ini',
+        ctaSubNote: 'Gratis simulasi desain & penempatan logo sebelum deal.',
+        eduTag: 'Cara Membaca Spesifikasi Pabrik',
+        eduTitle: 'Kenapa "28 Inci" Lebarnya Bisa 125 cm?',
+        eduDesc: 'Banyak pembeli sempat ragu karena mengira 28 inci (71 cm) itu sempit. Berikut cara mengukur yang dipakai di seluruh industri payung:',
+        eduCard1Title: 'Angka Inci = 1 Sisi Jari-Jari',
+        eduCard1Desc: 'Ukuran <strong>24", 26", 28", atau 30"</strong> diukur dari ujung atas payung mengikuti lengkungan kawat jari-jari hingga ke satu tepi kain (hanya setengah bentangan).',
+        eduCard2Title: 'Diameter = Bentangan Penuh',
+        eduCard2Desc: 'Saat dibuka penuh, dua sisi jari-jari (kiri dan kanan) membentuk kubah lingkaran penuh. Maka payung <strong>28 inci (71 cm)</strong> menghasilkan lebar bentangan <strong>120 – 125 cm</strong>.',
+        eduCard3Title: 'Patokan Cepat Memilih',
+        eduCard3Desc: 'Praktis masuk tas? Pilih <strong>Payung Lipat</strong>. Harian/event umum? Pilih <strong>Standar 24"</strong> atau <strong>26"</strong>. Hadiah VIP & muat 2 orang? Pilih <strong>Semi Golf 28"</strong> atau <strong>Golf 30"</strong>.',
+        tableTag: 'Ringkasan Spesifikasi',
+        tableTitle: 'Perbandingan 5 Ukuran Payung',
+        tableHint: 'Ketuk salah satu ukuran untuk melihat visualisasinya di atas.',
+        thType: 'Jenis & Ukuran',
+        thRib: 'Panjang Jari-Jari',
+        thDia: 'Diameter Terbuka',
+        thFeat: 'Varian Rangka & Fitur',
+        thCap: 'Kapasitas',
+        colorTag: 'Katalog Sampel Kain',
+        colorTitle: 'Pilihan Warna Kain Payung (46 Varian)',
+        colorSubtitle: 'Tersedia bahan kain polos standar (36 warna) maupun kain berlapis Silver Anti-UV (10 warna) yang dapat dipasang bolak-balik.',
+        tabColorAll: 'Semua Warna (46)',
+        tabColorPolos: 'Tanpa Lapisan Silver (36)',
+        tabColorSilver: 'Lapis Silver Anti-UV (10)',
+        searchPlaceholder: 'Cari kode (misal: 234) atau warna...',
+        bannerAll: '<strong>Panduan Pilihan Bahan:</strong> Tersedia dua jenis kain payung: <strong>1) Kain Polos Standar (36 Warna)</strong> tanpa lapisan silver, dan <strong>2) Kain Lapis Silver Anti-UV (10 Warna)</strong> yang dapat dipasang bolak-balik (warna di atas &amp; silver di bawah, atau sebaliknya silver di atas &amp; warna di bawah).',
+        bannerPolos: '<strong>Kain Polos Tanpa Lapisan Silver (36 Warna):</strong> Tampilan warna solid pada sisi luar maupun sisi dalam payung. Cocok untuk kebutuhan promosi umum, acara, maupun merchandise perusahaan.',
+        bannerSilver: '<strong>Kain Lapis Silver Anti-UV (10 Warna — Opsi Bolak-Balik):</strong> Memiliki lapisan pelindung sinar UV berwarna silver di salah satu sisinya. Pelanggan bebas memilih <strong>Sisi Warna di Atas &amp; Silver di Bawah</strong>, ataupun sebaliknya <strong>Sisi Silver di Atas &amp; Warna di Bawah</strong>.',
+        silverPosLabel: 'Posisi Lapisan Silver Anti-UV:',
+        btnSideColorTop: 'Warna di Atas & Silver di Bawah',
+        btnSideSilverTop: 'Silver di Atas & Warna di Bawah',
+        thColorSample: 'Sampel',
+        thColorCode: 'Kode Kain',
+        thColorName: 'Nama Warna',
+        thColorLayer: 'Jenis Lapisan',
+        thColorAction: 'Pilih',
+        badgePolos: 'Polos (Tanpa Silver)',
+        badgeSilver: 'Lapis Silver Anti-UV',
+        btnChooseColor: 'Pilih Warna',
+        btnChosenColor: 'Terpilih ✓',
+        colorEmpty: 'Tidak ada warna atau kode kain yang sesuai dengan pencarian.',
+        colorDisclaimer: '*Tampilan warna digital adalah pendekatan dari sampel kain asli dan dapat sedikit berbeda pada tiap layar.',
+        colorCountFmt: (n) => `Menampilkan ${n} warna`,
+        consultTitle: 'Sudah Menemukan Ukuran & Warna yang Pas?',
+        consultDesc: 'Kirimkan logo perusahaan atau acara Bapak/Ibu. Tim desain kami akan membuatkan <strong>mockup digital gratis</strong> di atas payung pilihan beserta estimasi harga terbaiknya—tanpa komitmen order di awal.',
+        consultPoint1: 'Desain & mockup digital <strong>100% Gratis</strong> sebelum deal',
+        consultPoint2: 'Cetak sablon tajam & awet untuk perusahaan, hotel, & instansi',
+        consultPoint3: 'Workshop & gudang langsung di Denpasar, Bali',
+        formBoxTitle: 'Siapkan Pesan Konsultasi Cepat',
+        formBoxSub: 'Otomatis menyesuaikan ukuran, opsi custom, & warna kain yang dipilih di atas:',
+        lblFormSize: 'Ukuran Payung Pilihan',
+        lblFormColor: 'Warna Kain Pilihan',
+        formColorNone: '-- Belum memilih / Konsultasi stok --',
+        lblFormQty: 'Estimasi Jumlah (Pcs)',
+        qtyPlaceholder: 'Contoh: 100',
+        lblFormName: 'Nama / Instansi',
+        namePlaceholder: 'Nama Bapak/Ibu',
+        lblFormPreview: 'Preview Pesan Siap Kirim',
+        waDirectText: 'Kirim via WhatsApp',
+        copyBtnText: 'Salin Teks',
+        stickyLabel: 'Pilihan Anda:',
+        stickyCtaBtn: 'Minta Mockup',
+        footerAddr: 'Jl. Pulau Batanta No. 6, Denpasar, Bali • Spesialis Souvenir & Payung Promosi Custom',
+        footerSub1: 'Panduan Visual Ukuran & Katalog Warna Payung Promosi',
+        footerSub2: 'Ukuran & diameter merupakan estimasi standar pabrik (± 1–2 cm)',
+        toastCopied: 'Teks pesan berhasil disalin! Silakan tempel di WhatsApp.',
+        toastCopyFail: 'Gagal menyalin otomatis, silakan salin teks di kotak.',
+        toastEvaReset: 'Handel dikembalikan ke Kayu Standar (Spon EVA khusus varian Otomatis).',
+        toastEvaAuto: 'Mekanisme otomatis dipilih (Spon EVA khusus varian Otomatis).'
+      },
+      en: {
+        pageTitle: 'Custom Umbrella Size Guide & Fabric Color Catalog | ukuran.payunghujan.com',
+        navSimulasi: 'Size Visualizer',
+        navEdukasi: 'How Inches Work',
+        navTabel: 'Size Chart',
+        navWarna: 'Fabric Colors',
+        headerCtaText: 'Free Mockup',
+        mobNav1: '1. Interactive Size Visualizer',
+        mobNav2: '2. Why Is 28" Actually 125 cm Wide?',
+        mobNav3: '3. Full Size Comparison Chart',
+        mobNav4: '4. 46 Fabric Color Swatches',
+        mobNav5: '5. Request Quote & Free Mockup',
+        mobNav5Badge: 'Free',
+        heroBadge: 'Visual Size & Fabric Color Guide Before Ordering Custom Umbrellas',
+        heroTitle: 'Pick the Right Size! Preview the <span class="text-amber-400">True Umbrella Span</span> Visually.',
+        heroDesc: 'Many assume a <strong>"28-inch umbrella"</strong> is only 71 cm wide. In fact, umbrella inch sizing measures <strong>a single rib length</strong>. Tap any size below or browse our 46 fabric colors.',
+        heroBtnSize: 'Size Visualizer',
+        heroBtnColor: 'Browse 46 Colors',
+        step1Label: 'Tap Umbrella Size:',
+        compareToggleLabel: 'Compare shadow vs <strong>Standard 24"</strong>',
+        humanScaleLabel: 'Human Scale (~170 cm / 5\'7")',
+        rulerCenterLabel: '0 (Center)',
+        ghostLabelText: 'Standard 24" (105 cm)',
+        person1Label: '1 Person',
+        legendYellow: '<strong>Yellow:</strong> Single Rib Length',
+        legendBlue: '<strong>Red:</strong> Open Canopy Diameter',
+        lblMetricRib: 'Rib Length (1 Side)',
+        lblMetricDiameter: 'Open Diameter',
+        lblMetricDiameterSub: 'Full open span',
+        lblMetricCapacity: 'Coverage Capacity',
+        lblMetricMech: 'Mechanism / Frame',
+        golfCustomTitle: 'Golf 30" Custom Options',
+        golfCustomBadge: 'Customizable',
+        golfRibLabel: '1. Rib / Frame & Opening Mechanism:',
+        golfHandleLabel: '2. Handle Style Selection:',
+        golfHandleDefaultHint: 'Default: Straight Wood',
+        evaNoteHint: '*Note: <strong>EVA Foam</strong> handle is available exclusively for the <strong>Auto Open</strong> variant.',
+        useCasesTitle: 'Recommended Use Cases:',
+        ctaOrderText: 'Request Free Mockup for This Size',
+        ctaSubNote: 'Free digital logo placement mockup before any commitment.',
+        eduTag: 'How Industry Sizing Works',
+        eduTitle: 'Why Does "28 Inches" Span 125 cm Wide?',
+        eduDesc: 'Buyers often worry that 28 inches (71 cm) sounds narrow. Here is the global standard used across umbrella manufacturing:',
+        eduCard1Title: 'Inches = Single Rib Length',
+        eduCard1Desc: 'Sizes like <strong>24", 26", 28", or 30"</strong> are measured along the curved wire rib from the top notch down to one outer edge (half the span).',
+        eduCard2Title: 'Diameter = Full Canopy Span',
+        eduCard2Desc: 'When fully opened, both opposite ribs form a wide dome. A <strong>28-inch (71 cm)</strong> rib creates an open canopy span of <strong>120 – 125 cm</strong>.',
+        eduCard3Title: 'Quick Selection Rule',
+        eduCard3Desc: 'Need it to fit inside a bag? Choose <strong>Folding</strong>. Daily events? Choose <strong>Standard 24"</strong> or <strong>26"</strong>. VIP gifts & 2-person coverage? Pick <strong>Semi Golf 28"</strong> or <strong>Golf 30"</strong>.',
+        tableTag: 'Specifications Summary',
+        tableTitle: '5 Umbrella Sizes Comparison',
+        tableHint: 'Tap any row to preview its scale on the visualizer above.',
+        thType: 'Type & Size',
+        thRib: 'Rib Length',
+        thDia: 'Open Diameter',
+        thFeat: 'Frame & Features',
+        thCap: 'Capacity',
+        colorTag: 'Fabric Swatch Catalog',
+        colorTitle: 'Umbrella Fabric Color Options (46 Swatches)',
+        colorSubtitle: 'Available in standard solid fabric (36 colors) and Silver Anti-UV coated fabric (10 colors) with reversible mounting.',
+        tabColorAll: 'All Colors (46)',
+        tabColorPolos: 'Without Silver Coating (36)',
+        tabColorSilver: 'Silver Anti-UV Coated (10)',
+        searchPlaceholder: 'Search code (e.g. 234) or color name...',
+        bannerAll: '<strong>Fabric Options Guide:</strong> Choose between <strong>1) Standard Solid Fabric (36 Colors)</strong> without silver coating, or <strong>2) Silver Anti-UV Coated Fabric (10 Colors)</strong> which is reversible (colored side on top &amp; silver underneath, or silver on top &amp; color underneath).',
+        bannerPolos: '<strong>Standard Solid Fabric — No Silver Coating (36 Colors):</strong> Consistent solid color on both exterior and interior sides. Ideal for general promotions, events, and corporate giveaways.',
+        bannerSilver: '<strong>Silver Anti-UV Coated Fabric (10 Colors — Reversible):</strong> Features a UV-blocking silver coating on one side. You may order <strong>Color on Top &amp; Silver Underneath</strong>, or reversed with <strong>Silver on Top &amp; Color Underneath</strong>.',
+        silverPosLabel: 'Silver Anti-UV Layer Position:',
+        btnSideColorTop: 'Color on Top & Silver Underneath',
+        btnSideSilverTop: 'Silver on Top & Color Underneath',
+        thColorSample: 'Swatch',
+        thColorCode: 'Fabric Code',
+        thColorName: 'Color Name',
+        thColorLayer: 'Coating Type',
+        thColorAction: 'Select',
+        badgePolos: 'Solid (No Silver)',
+        badgeSilver: 'Silver Anti-UV',
+        btnChooseColor: 'Select Color',
+        btnChosenColor: 'Selected ✓',
+        colorEmpty: 'No fabric colors or codes match your search.',
+        colorDisclaimer: '*On-screen colors are digital approximations of physical swatches and may vary slightly across displays.',
+        colorCountFmt: (n) => `Showing ${n} colors`,
+        consultTitle: 'Found the Right Size & Fabric Color?',
+        consultDesc: 'Send us your company or event logo. Our design team will prepare a <strong>free digital mockup</strong> on your chosen umbrella along with our best quote—no upfront obligation.',
+        consultPoint1: '<strong>100% Free</strong> digital design & logo mockup before ordering',
+        consultPoint2: 'Sharp, durable screen printing for corporates, hotels, & events',
+        consultPoint3: 'Direct workshop & warehouse in Denpasar, Bali',
+        formBoxTitle: 'Quick Inquiry Message Builder',
+        formBoxSub: 'Automatically updates with your selected size, custom specs, and fabric color:',
+        lblFormSize: 'Selected Umbrella Size',
+        lblFormColor: 'Selected Fabric Color',
+        formColorNone: '-- Not selected yet / Ask stock --',
+        lblFormQty: 'Estimated Quantity (Pcs)',
+        qtyPlaceholder: 'Example: 100',
+        lblFormName: 'Your Name / Company',
+        namePlaceholder: 'Your Name / Organization',
+        lblFormPreview: 'Ready-to-Send Message Preview',
+        waDirectText: 'Send via WhatsApp',
+        copyBtnText: 'Copy Text',
+        stickyLabel: 'Selected:',
+        stickyCtaBtn: 'Free Mockup',
+        footerAddr: 'Jl. Pulau Batanta No. 6, Denpasar, Bali • Custom Promotional Umbrella Specialist',
+        footerSub1: 'Visual Size Guide & Fabric Color Catalog',
+        footerSub2: 'Dimensions & diameters follow standard factory tolerances (± 1–2 cm)',
+        toastCopied: 'Message copied to clipboard! Paste it in WhatsApp.',
+        toastCopyFail: 'Could not auto-copy, please copy the text manually.',
+        toastEvaReset: 'Handle reset to Straight Wood (EVA Foam is for Auto Open only).',
+        toastEvaAuto: 'Switched to Auto Open mechanism (required for EVA Foam handle).'
+      }
+    };
+
+    // ==========================================
+    // 2. UMBRELLA SIZE DATA (BILINGUAL)
+    // ==========================================
     const umbrellaData = [
       {
         id: 'lipat',
-        shortName: 'Payung Lipat',
+        shortName: { id: 'Payung Lipat', en: 'Folding' },
         mobileDim: 'Ø 95–100 cm',
-        badge: 'Praktis Masuk Tas',
-        categoryLabel: 'Kategori 1 dari 5 • Compact & Portable',
-        title: 'Payung Lipat (Lipat 2 & Lipat 3)',
-        subtitle: 'Tersedia mekanisme manual maupun duomatic (buka & tutup otomatis). Solusi paling ringkas untuk dibawa di dalam tas kerja atau laci mobil.',
-        ribIn: '± 21 – 23 inci',
+        badge: { id: 'Praktis Masuk Tas', en: 'Bag-Friendly Compact' },
+        categoryLabel: { id: 'Kategori 1 dari 5 • Compact & Portable', en: 'Category 1 of 5 • Compact & Portable' },
+        title: { id: 'Payung Lipat (Lipat 2 & Lipat 3)', en: 'Folding Umbrella (2-Fold & 3-Fold)' },
+        subtitle: {
+          id: 'Tersedia mekanisme manual maupun duomatic (buka & tutup otomatis). Solusi paling ringkas untuk dibawa di dalam tas kerja atau laci mobil.',
+          en: 'Available in manual or duomatic (auto open & close) mechanisms. Most compact choice for briefcases, backpacks, or car gloveboxes.'
+        },
+        ribIn: { id: '± 21 – 23 inci', en: '~ 21 – 23 in' },
         ribCm: '± 53 – 58 cm',
-        ribShortCallout: 'Jari-jari: 21–23" (±55 cm)',
+        ribShortCallout: { id: 'Jari-jari: 21–23" (±55 cm)', en: 'Rib: 21–23" (~55 cm)' },
         diameterText: '± 95 – 100 cm',
         diameterAvgCm: 97.5,
-        capacity: 'Pas 1 Orang',
-        capacityNote: 'Ideal untuk pemakaian personal',
+        capacity: { id: 'Pas 1 Orang', en: 'Fits 1 Person' },
+        capacityNote: { id: 'Ideal untuk pemakaian personal', en: 'Ideal for personal daily carry' },
         peopleCount: 1,
-        mechanism: 'Manual / Duomatic',
-        foldInfo: 'Terlipat: ± 25 – 40 cm',
+        mechanism: { id: 'Manual / Duomatic', en: 'Manual / Duomatic' },
+        foldInfo: { id: 'Terlipat: ± 25 – 40 cm', en: 'Folded: ~ 25 – 40 cm' },
         handleType: 'compact',
-        useCases: [
-          'Souvenir seminar, workshop, & goodie bag peserta',
-          'Merchandise karyawan & nasabah bank yang mobilitasnya tinggi',
-          'Praktis disimpan di tas ransel, totebag, maupun dashboard mobil'
-        ]
+        useCases: {
+          id: [
+            'Souvenir seminar, workshop, & goodie bag peserta',
+            'Merchandise karyawan & nasabah bank yang mobilitasnya tinggi',
+            'Praktis disimpan di tas ransel, totebag, maupun dashboard mobil'
+          ],
+          en: [
+            'Seminars, workshops, & attendee goodie bags',
+            'Corporate & banking merchandise for commuters',
+            'Fits effortlessly inside backpacks, totes, or car compartments'
+          ]
+        }
       },
       {
         id: 'standar-24',
-        shortName: 'Standar 24"',
+        shortName: { id: 'Standar 24"', en: 'Standard 24"' },
         mobileDim: 'Ø ± 105 cm',
-        badge: 'Paling Umum Harian',
-        categoryLabel: 'Kategori 2 dari 5 • Standard Stick Umbrella',
-        title: 'Payung Standar 24 Inci',
-        subtitle: 'Model gagang lurus yang kokoh dan klasik. Merupakan ukuran standar paling umum digunakan untuk kebutuhan souvenir harian.',
-        ribIn: '24 inci',
+        badge: { id: 'Paling Umum Harian', en: 'Everyday Classic' },
+        categoryLabel: { id: 'Kategori 2 dari 5 • Standard Stick Umbrella', en: 'Category 2 of 5 • Standard Stick Umbrella' },
+        title: { id: 'Payung Standar 24 Inci', en: 'Standard 24-Inch Stick Umbrella' },
+        subtitle: {
+          id: 'Model gagang lurus yang kokoh dan klasik. Merupakan ukuran standar paling umum digunakan untuk kebutuhan souvenir harian.',
+          en: 'Sturdy classic straight-handle stick design. The most common standard size for everyday promotional giveaways.'
+        },
+        ribIn: { id: '24 inci', en: '24 in' },
         ribCm: '± 61 cm',
-        ribShortCallout: 'Jari-jari: 24" (±61 cm)',
+        ribShortCallout: { id: 'Jari-jari: 24" (±61 cm)', en: 'Rib: 24" (~61 cm)' },
         diameterText: '± 105 cm',
         diameterAvgCm: 105,
-        capacity: 'Cukup 1 Orang',
-        capacityNote: 'Nyaman untuk 1 orang dewasa',
+        capacity: { id: 'Cukup 1 Orang', en: '1 Adult Comfortably' },
+        capacityNote: { id: 'Nyaman untuk 1 orang dewasa', en: 'Comfortable solo rain protection' },
         peopleCount: 1,
-        mechanism: 'Gagang Lurus',
-        foldInfo: 'Panjang total: ± 82 cm',
+        mechanism: { id: 'Gagang Lurus', en: 'Straight Handle' },
+        foldInfo: { id: 'Panjang total: ± 82 cm', en: 'Total length: ~ 82 cm' },
         handleType: 'straight',
-        useCases: [
-          'Souvenir promosi perusahaan dengan anggaran paling efisien',
-          'Kebutuhan operasional harian hotel, villa, & restoran',
-          'Merchandise event massal dengan area sablon logo jelas'
-        ]
+        useCases: {
+          id: [
+            'Souvenir promosi perusahaan dengan anggaran paling efisien',
+            'Kebutuhan operasional harian hotel, villa, & restoran',
+            'Merchandise event massal dengan area sablon logo jelas'
+          ],
+          en: [
+            'Budget-efficient corporate promotional giveaways',
+            'Daily hospitality operations for hotels, villas, & restaurants',
+            'Large-scale event merchandise with clear logo print panels'
+          ]
+        }
       },
       {
         id: 'ukuran-26',
-        shortName: 'Ukuran 26"',
+        shortName: { id: 'Ukuran 26"', en: 'Medium 26"' },
         mobileDim: 'Ø ± 115 cm',
-        badge: 'Banyak Dicari',
-        categoryLabel: 'Kategori 3 dari 5 • Ruji Single Chrome',
-        title: 'Payung 26 Inci (Ruji Single Chrome)',
-        subtitle: 'Ukuran tengah antara standar dan semi-golf dengan tampilan ruji single chrome yang bersih dan elegan. Sangat banyak dicari klien.',
-        ribIn: '26 inci',
+        badge: { id: 'Banyak Dicari', en: 'Popular Mid-Size' },
+        categoryLabel: { id: 'Kategori 3 dari 5 • Ruji Single Chrome', en: 'Category 3 of 5 • Single Chrome Ribs' },
+        title: { id: 'Payung 26 Inci (Ruji Single Chrome)', en: '26-Inch Umbrella (Single Chrome Ribs)' },
+        subtitle: {
+          id: 'Ukuran tengah antara standar dan semi-golf dengan tampilan ruji single chrome yang bersih dan elegan. Sangat banyak dicari klien.',
+          en: 'Mid-size option between standard and semi-golf featuring a clean, sleek single chrome frame. Highly requested by corporate clients.'
+        },
+        ribIn: { id: '26 inci', en: '26 in' },
         ribCm: '± 66 cm',
-        ribShortCallout: 'Jari-jari: 26" (±66 cm)',
+        ribShortCallout: { id: 'Jari-jari: 26" (±66 cm)', en: 'Rib: 26" (~66 cm)' },
         diameterText: '± 115 cm',
         diameterAvgCm: 115,
-        capacity: 'Lega 1 Orang',
-        capacityNote: 'Perlindungan ekstra untuk 1 orang + tas',
+        capacity: { id: 'Lega 1 Orang', en: 'Spacious for 1' },
+        capacityNote: { id: 'Perlindungan ekstra untuk 1 orang + tas', en: 'Extra coverage for 1 person + bag' },
         peopleCount: 1.3,
-        mechanism: 'Ruji Single Chrome',
-        foldInfo: 'Panjang total: ± 89 cm',
+        mechanism: { id: 'Ruji Single Chrome', en: 'Single Chrome Ribs' },
+        foldInfo: { id: 'Panjang total: ± 89 cm', en: 'Total length: ~ 89 cm' },
         handleType: 'straight',
-        useCases: [
-          'Klien yang merasa 24" kurang lebar tapi tidak ingin terlalu besar',
-          'Merchandise korporat dengan tampilan rangka chrome elegan',
-          'Perlindungan ekstra bagi pengguna yang membawa tas kerja/ransel'
-        ]
+        useCases: {
+          id: [
+            'Klien yang merasa 24" kurang lebar tapi tidak ingin terlalu besar',
+            'Merchandise korporat dengan tampilan rangka chrome elegan',
+            'Perlindungan ekstra bagi pengguna yang membawa tas kerja/ransel'
+          ],
+          en: [
+            'Clients wanting wider coverage than 24" without oversized bulk',
+            'Corporate merchandise with a sleek chrome shaft finish',
+            'Extra shoulder and backpack coverage in heavy rain'
+          ]
+        }
       },
       {
         id: 'semi-golf-28',
-        shortName: 'Semi Golf 28"',
+        shortName: { id: 'Semi Golf 28"', en: 'Semi Golf 28"' },
         mobileDim: 'Ø 120–125 cm',
-        badge: 'Paling Favorit Kantor',
-        categoryLabel: 'Kategori 4 dari 5 • Auto Open Favorite',
-        title: 'Payung Semi Golf 28 Inci (Otomatis)',
-        subtitle: 'Ukuran paling favorit untuk souvenir perusahaan dan event kantor. Dilengkapi tombol bukaan otomatis (auto open) yang praktis saat turun dari mobil.',
-        ribIn: '28 inci',
+        badge: { id: 'Paling Favorit Kantor', en: 'Corporate Best-Seller' },
+        categoryLabel: { id: 'Kategori 4 dari 5 • Auto Open Favorite', en: 'Category 4 of 5 • Auto Open Favorite' },
+        title: { id: 'Payung Semi Golf 28 Inci (Otomatis)', en: 'Semi Golf 28-Inch Umbrella (Auto Open)' },
+        subtitle: {
+          id: 'Ukuran paling favorit untuk souvenir perusahaan dan event kantor. Dilengkapi tombol bukaan otomatis (auto open) yang praktis saat turun dari mobil.',
+          en: 'Our #1 best-seller for corporate gifts and company events. Features a push-button auto-open mechanism for effortless one-hand opening.'
+        },
+        ribIn: { id: '28 inci', en: '28 in' },
         ribCm: '± 71 cm',
-        ribShortCallout: 'Jari-jari: 28" (±71 cm)',
+        ribShortCallout: { id: 'Jari-jari: 28" (±71 cm)', en: 'Rib: 28" (~71 cm)' },
         diameterText: '± 120 – 125 cm',
         diameterAvgCm: 122.5,
-        capacity: 'Muat 2 Orang',
-        capacityNote: 'Bentangan 1,2 meter lebih',
+        capacity: { id: 'Muat 2 Orang', en: 'Fits 2 People' },
+        capacityNote: { id: 'Bentangan 1,2 meter lebih', en: 'Over 1.2 meters wide span' },
         peopleCount: 2,
-        mechanism: 'Tombol Otomatis',
-        foldInfo: 'Panjang total: ± 95 cm',
+        mechanism: { id: 'Tombol Otomatis', en: 'Auto Open Button' },
+        foldInfo: { id: 'Panjang total: ± 95 cm', en: 'Total length: ~ 95 cm' },
         handleType: 'golf',
-        useCases: [
-          'Souvenir resmi perusahaan, BUMN, perbankan, & instansi pemerintah',
-          'Hadiah relasi bisnis (corporate gift) & paket gathering kantor',
-          'Nyaman dipakai berdua saat hujan deras tanpa bahu basah'
-        ]
+        useCases: {
+          id: [
+            'Souvenir resmi perusahaan, BUMN, perbankan, & instansi pemerintah',
+            'Hadiah relasi bisnis (corporate gift) & paket gathering kantor',
+            'Nyaman dipakai berdua saat hujan deras tanpa bahu basah'
+          ],
+          en: [
+            'Official corporate, banking, & government agency merchandise',
+            'Executive client gifts & company gathering packages',
+            'Comfortably shields two adults walking side by side'
+          ]
+        }
       },
       {
         id: 'golf-30',
-        shortName: 'Golf 30"',
+        shortName: { id: 'Golf 30"', en: 'Golf 30"' },
         mobileDim: 'Ø 130–135 cm',
-        badge: 'Ekstra Luas & Custom',
-        categoryLabel: 'Kategori 5 dari 5 • Extra Large Golf (Custom)',
-        title: 'Payung Golf 30 Inci',
-        subtitle: 'Bentangan terluas (130–135 cm) untuk perlindungan maksimal. Bisa custom pilihan ruji (single, double, fiber manual/otomatis) serta model handel sesuai kebutuhan.',
-        ribIn: '30 inci',
+        badge: { id: 'Ekstra Luas & Custom', en: 'Extra Wide & Custom' },
+        categoryLabel: { id: 'Kategori 5 dari 5 • Extra Large Golf (Custom)', en: 'Category 5 of 5 • Extra Large Golf (Custom)' },
+        title: { id: 'Payung Golf 30 Inci', en: 'Golf 30-Inch Umbrella' },
+        subtitle: {
+          id: 'Bentangan terluas (130–135 cm) untuk perlindungan maksimal. Bisa custom pilihan ruji (single, double, fiber manual/otomatis) serta model handel sesuai kebutuhan.',
+          en: 'Maximum canopy coverage (130–135 cm). Customizable rib structures (single, double, manual/auto fiberglass) and handle styles.'
+        },
+        ribIn: { id: '30 inci', en: '30 in' },
         ribCm: '± 76 cm',
-        ribShortCallout: 'Jari-jari: 30" (±76 cm)',
+        ribShortCallout: { id: 'Jari-jari: 30" (±76 cm)', en: 'Rib: 30" (~76 cm)' },
         diameterText: '± 130 – 135 cm',
         diameterAvgCm: 132.5,
-        capacity: 'Muat 2 Orang Dewasa',
-        capacityNote: 'Perlindungan ekstra luas',
+        capacity: { id: 'Muat 2 Orang Dewasa', en: 'Fits 2 Adults Easily' },
+        capacityNote: { id: 'Perlindungan ekstra luas', en: 'Maximum full-body shelter' },
         peopleCount: 2,
-        mechanism: 'Manual / Otomatis',
-        foldInfo: 'Panjang total: ± 100 cm',
+        mechanism: { id: 'Manual / Otomatis', en: 'Manual / Auto Open' },
+        foldInfo: { id: 'Panjang total: ± 100 cm', en: 'Total length: ~ 100 cm' },
         handleType: 'wood-straight',
-        useCases: [
-          'Turnamen golf, hadiah klien VIP, & merchandise eksklusif',
-          'Layanan vallet / payung tamu hotel bintang 5 & resort di Bali',
-          'Bisa request rangka fiber/double & gagang Kayu J atau Spon EVA'
-        ]
+        useCases: {
+          id: [
+            'Turnamen golf, hadiah klien VIP, & merchandise eksklusif',
+            'Layanan vallet / payung tamu hotel bintang 5 & resort di Bali',
+            'Bisa request rangka fiber/double & gagang Kayu J atau Spon EVA'
+          ],
+          en: [
+            'Golf tournaments, VIP client gifts, & luxury brand merchandise',
+            'Valet & guest umbrellas for 5-star hotels and resorts in Bali',
+            'Custom fiberglass/double ribs & Wood J-Hook or EVA Foam handles'
+          ]
+        }
       }
     ];
 
-    // Golf 30" Custom Options
     const golfRibChoices = [
-      { id: 'single', label: 'Ruji Single', isAuto: false, isDouble: false },
-      { id: 'double', label: 'Ruji Double', isAuto: false, isDouble: true },
-      { id: 'fiber-manual', label: 'Fiber Manual', isAuto: false, isDouble: false },
-      { id: 'fiber-auto', label: 'Fiber Otomatis', isAuto: true, isDouble: false }
+      { id: 'single', label: { id: 'Ruji Single', en: 'Single Rib' }, isAuto: false, isDouble: false },
+      { id: 'double', label: { id: 'Ruji Double', en: 'Double Rib' }, isAuto: false, isDouble: true },
+      { id: 'fiber-manual', label: { id: 'Fiber Manual', en: 'Manual Fiberglass' }, isAuto: false, isDouble: false },
+      { id: 'fiber-auto', label: { id: 'Fiber Otomatis', en: 'Auto Fiberglass' }, isAuto: true, isDouble: false }
     ];
 
     const golfHandleChoices = [
-      { id: 'kayu-standar', label: 'Kayu (Standar)', shape: 'wood-straight', requiresAuto: false },
-      { id: 'kayu-j', label: 'Kayu J (Lengkung)', shape: 'wood-j', requiresAuto: false },
-      { id: 'plastik-pedal', label: 'Plastik Pedal', shape: 'plastic-pedal', requiresAuto: false },
-      { id: 'spon-eva', label: 'Spon EVA (Otomatis)', shape: 'golf-eva', requiresAuto: true }
+      { id: 'kayu-standar', label: { id: 'Kayu (Standar)', en: 'Wood (Default)' }, shape: 'wood-straight', requiresAuto: false },
+      { id: 'kayu-j', label: { id: 'Kayu J (Lengkung)', en: 'Wood J-Hook' }, shape: 'wood-j', requiresAuto: false },
+      { id: 'plastik-pedal', label: { id: 'Plastik Pedal', en: 'Plastic Pedal' }, shape: 'plastic-pedal', requiresAuto: false },
+      { id: 'spon-eva', label: { id: 'Spon EVA (Otomatis)', en: 'EVA Foam (Auto)' }, shape: 'golf-eva', requiresAuto: true }
     ];
 
-    let activeIndex = 3; // Default Semi Golf 28"
+    // ==========================================
+    // 3. FABRIC COLOR CATALOG DATA (46 SWATCHES)
+    // ==========================================
+    const katalogKain = [
+      { id: 'polos-1', kategori: 'polos', kode: '1', namaId: 'Putih', namaEn: 'White', hex: '#ECEFEF' },
+      { id: 'polos-2', kategori: 'polos', kode: '2', namaId: 'Krem / Gading', namaEn: 'Cream / Ivory', hex: '#D7D6C4' },
+      { id: 'polos-4', kategori: 'polos', kode: '4', namaId: 'Krem Tua / Zaitun Muda', namaEn: 'Khaki / Light Olive', hex: '#B6B16A' },
+      { id: 'polos-5', kategori: 'polos', kode: '5', namaId: 'Kuning Lemon', namaEn: 'Lemon Yellow', hex: '#E2DC19' },
+      { id: 'polos-6', kategori: 'polos', kode: '6', namaId: 'Kuning Kunyit / Emas', namaEn: 'Golden Yellow', hex: '#F4A900' },
+      { id: 'polos-7', kategori: 'polos', kode: '7', namaId: 'Merah Terang', namaEn: 'Bright Red', hex: '#E31C24' },
+      { id: 'polos-8', kategori: 'polos', kode: '8', namaId: 'Biru Muda / Biru Baby', namaEn: 'Light Baby Blue', hex: '#54B8DC' },
+      { id: 'polos-10', kategori: 'polos', kode: '10', namaId: 'Biru BCA / Royal Blue', namaEn: 'Royal Blue', hex: '#1055B5' },
+      { id: 'polos-11', kategori: 'polos', kode: '11', namaId: 'Hijau Daun / Hijau Cerah', namaEn: 'Kelly Green', hex: '#0FA64A' },
+      { id: 'polos-15', kategori: 'polos', kode: '15', namaId: 'Cokelat Tanah / Kopi', namaEn: 'Medium Coffee Brown', hex: '#6E3926' },
+      { id: 'polos-16', kategori: 'polos', kode: '16', namaId: 'Cokelat Tua', namaEn: 'Dark Espresso Brown', hex: '#3D2B27' },
+      { id: 'polos-17', kategori: 'polos', kode: '17', namaId: 'Biru Dongker', namaEn: 'Navy Blue', hex: '#1E2433' },
+      { id: 'polos-18', kategori: 'polos', kode: '18', namaId: 'Hitam', namaEn: 'Black', hex: '#18191B' },
+      { id: 'polos-20', kategori: 'polos', kode: '20', namaId: 'Merah Marun', namaEn: 'Maroon', hex: '#9C2220' },
+      { id: 'polos-21', kategori: 'polos', kode: '21', namaId: 'Abu-abu Kebiruan', namaEn: 'Slate Grey / Steel Blue', hex: '#849DA1' },
+      { id: 'polos-23', kategori: 'polos', kode: '23', namaId: 'Kuning Kenari', namaEn: 'Canary Yellow', hex: '#F4DB12' },
+      { id: 'polos-24', kategori: 'polos', kode: '24', namaId: 'Oranye Kemerahan', namaEn: 'Red Orange', hex: '#F25729' },
+      { id: 'polos-25', kategori: 'polos', kode: '25', namaId: 'Merah Hati / Marun Gelap', namaEn: 'Dark Maroon', hex: '#94171D' },
+      { id: 'polos-28', kategori: 'polos', kode: '28', namaId: 'Biru Langit / Cyan', namaEn: 'Sky Blue / Cyan', hex: '#16A6DF' },
+      { id: 'polos-29', kategori: 'polos', kode: '29', namaId: 'Ungu Terong / Ungu Tua', namaEn: 'Dark Purple', hex: '#5B3388' },
+      { id: 'polos-33', kategori: 'polos', kode: '33', namaId: 'Oranye Cerah', namaEn: 'Bright Orange', hex: '#EE7E28' },
+      { id: 'polos-39', kategori: 'polos', kode: '39', namaId: 'Ungu Violet', namaEn: 'Violet Purple', hex: '#6651B5' },
+      { id: 'polos-201', kategori: 'polos', kode: '201', namaId: 'Merah Muda Pastel / Baby Pink', namaEn: 'Pastel Baby Pink', hex: '#F490AA' },
+      { id: 'polos-234', kategori: 'polos', kode: '234', namaId: 'Kuning Kehijauan / Chartreuse', namaEn: 'Chartreuse / Yellow Green', hex: '#CAC325' },
+      { id: 'polos-246', kategori: 'polos', kode: '246', namaId: 'Merah Muda Magenta / Pink Fanta', namaEn: 'Hot Pink / Magenta', hex: '#DB3573' },
+      { id: 'polos-299', kategori: 'polos', kode: '299', namaId: 'Biru Elektrik (Pantone 299)', namaEn: 'Electric Blue (Pantone 299)', hex: '#1153BE' },
+      { id: 'polos-368', kategori: 'polos', kode: '368', namaId: 'Hijau Pupus / Lime Green', namaEn: 'Lime Green', hex: '#69C308' },
+      { id: 'polos-405', kategori: 'polos', kode: '405', namaId: 'Hijau Zamrud Terang', namaEn: 'Bright Emerald Green', hex: '#04A05A' },
+      { id: 'polos-427C', kategori: 'polos', kode: '427 C', namaId: 'Abu-abu Muda / Silver Grey', namaEn: 'Light Silver Grey', hex: '#A7ADAD' },
+      { id: 'polos-445C', kategori: 'polos', kode: '445 C', namaId: 'Abu-abu Tua / Charcoal', namaEn: 'Charcoal Dark Grey', hex: '#3D4440' },
+      { id: 'polos-3285', kategori: 'polos', kode: '3285', namaId: 'Hijau Toska Tua / Emerald', namaEn: 'Deep Teal Green', hex: '#077A5D' },
+      { id: 'polos-3305', kategori: 'polos', kode: '3305', namaId: 'Hijau Tua / Hijau Botol', namaEn: 'Forest / Bottle Green', hex: '#1E613E' },
+      { id: 'polos-7058', kategori: 'polos', kode: '7058', namaId: 'Biru Safir / Biru Sedang', namaEn: 'Sapphire Blue', hex: '#214EA2' },
+      { id: 'polos-8038', kategori: 'polos', kode: '8038', namaId: 'Hijau Lumut Tua', namaEn: 'Dark Moss Green', hex: '#156746' },
+      { id: 'polos-TC431', kategori: 'polos', kode: 'TC 431', namaId: 'Hijau Stabilo / Neon', namaEn: 'Neon Green', hex: '#54D22B' },
+      { id: 'polos-Fusia', kategori: 'polos', kode: 'Fusia', namaId: 'Ungu Fuchsia / Magenta Tua', namaEn: 'Deep Fuchsia', hex: '#9C1768' },
+
+      { id: 'silver-7', kategori: 'silver', kode: '7', namaId: 'Merah Terang', namaEn: 'Bright Red', hex: '#DC2228' },
+      { id: 'silver-10', kategori: 'silver', kode: '10', namaId: 'Biru BCA / Royal Blue', namaEn: 'Royal Blue', hex: '#0E4BB1' },
+      { id: 'silver-11', kategori: 'silver', kode: '11', namaId: 'Hijau Daun / Hijau Cerah', namaEn: 'Kelly Green', hex: '#09A54A' },
+      { id: 'silver-15', kategori: 'silver', kode: '15', namaId: 'Cokelat Tanah / Kopi', namaEn: 'Medium Coffee Brown', hex: '#7D4A35' },
+      { id: 'silver-17', kategori: 'silver', kode: '17', namaId: 'Biru Dongker', namaEn: 'Navy Blue', hex: '#192131' },
+      { id: 'silver-18', kategori: 'silver', kode: '18', namaId: 'Hitam', namaEn: 'Black', hex: '#18191B' },
+      { id: 'silver-20', kategori: 'silver', kode: '20', namaId: 'Merah Marun', namaEn: 'Maroon', hex: '#681B1E' },
+      { id: 'silver-29', kategori: 'silver', kode: '29', namaId: 'Ungu Terong / Ungu Tua', namaEn: 'Dark Purple', hex: '#6B328A' },
+      { id: 'silver-33', kategori: 'silver', kode: '33', namaId: 'Oranye Cerah', namaEn: 'Bright Orange', hex: '#EE6C1D' },
+      { id: 'silver-Fusia', kategori: 'silver', kode: 'Fusia', namaId: 'Ungu Fuchsia / Magenta Tua', namaEn: 'Deep Fuchsia', hex: '#AA166B' }
+    ];
+
+    // ==========================================
+    // 4. APPLICATION STATE
+    // ==========================================
+    let currentLang = 'id';
+    let activeIndex = 3; // Semi Golf 28"
     let selectedGolfRib = 'fiber-auto';
     let selectedGolfHandle = 'kayu-standar';
 
-    // DOM Elements
+    let colorFilter = 'all';
+    let colorSearch = '';
+    let selectedColorId = '';
+    let silverSide = 'color-top';
+
     const sizeSelector = document.getElementById('sizeSelector');
     const compareToggle = document.getElementById('compareToggle');
     const ghostComparison = document.getElementById('ghostComparison');
     const comparisonTableBody = document.getElementById('comparisonTableBody');
     const mobileComparisonCards = document.getElementById('mobileComparisonCards');
     const formSizeSelect = document.getElementById('formSizeSelect');
+    const formColorSelect = document.getElementById('formColorSelect');
     const formQty = document.getElementById('formQty');
     const formName = document.getElementById('formName');
     const generatedMessage = document.getElementById('generatedMessage');
     const copyMsgBtn = document.getElementById('copyMsgBtn');
     const toastBox = document.getElementById('toastBox');
 
-    // Mobile Menu Drawer Logic
+    // Mobile Menu Drawer
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenuDrawer = document.getElementById('mobileMenuDrawer');
     const menuIconOpen = document.getElementById('menuIconOpen');
@@ -812,15 +1279,9 @@
 
     mobileMenuBtn.addEventListener('click', () => {
       const isHidden = mobileMenuDrawer.classList.contains('hidden');
-      if (isHidden) {
-        mobileMenuDrawer.classList.remove('hidden');
-        menuIconOpen.classList.add('hidden');
-        menuIconClose.classList.remove('hidden');
-      } else {
-        mobileMenuDrawer.classList.add('hidden');
-        menuIconOpen.classList.remove('hidden');
-        menuIconClose.classList.add('hidden');
-      }
+      mobileMenuDrawer.classList.toggle('hidden', !isHidden);
+      menuIconOpen.classList.toggle('hidden', isHidden);
+      menuIconClose.classList.toggle('hidden', !isHidden);
     });
 
     document.querySelectorAll('.mobile-nav-link').forEach(link => {
@@ -831,17 +1292,143 @@
       });
     });
 
-    // Initialize UI
-    function init() {
+    // ==========================================
+    // 5. LANGUAGE SWITCHING LOGIC
+    // ==========================================
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      const t = i18n[lang];
+      document.title = t.pageTitle;
+
+      const btnId = document.getElementById('langBtnId');
+      const btnEn = document.getElementById('langBtnEn');
+      if (lang === 'id') {
+        btnId.className = 'px-2 sm:px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-extrabold transition-all bg-[#E60000] text-white shadow-sm';
+        btnEn.className = 'px-2 sm:px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-extrabold transition-all text-slate-400 hover:text-white';
+      } else {
+        btnEn.className = 'px-2 sm:px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-extrabold transition-all bg-[#E60000] text-white shadow-sm';
+        btnId.className = 'px-2 sm:px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-extrabold transition-all text-slate-400 hover:text-white';
+      }
+
+      document.getElementById('navSimulasi').textContent = t.navSimulasi;
+      document.getElementById('navEdukasi').textContent = t.navEdukasi;
+      document.getElementById('navTabel').textContent = t.navTabel;
+      document.getElementById('navWarna').textContent = t.navWarna;
+      document.getElementById('headerCtaText').textContent = t.headerCtaText;
+
+      document.getElementById('mobNav1').textContent = t.mobNav1;
+      document.getElementById('mobNav2').textContent = t.mobNav2;
+      document.getElementById('mobNav3').textContent = t.mobNav3;
+      document.getElementById('mobNav4').textContent = t.mobNav4;
+      document.getElementById('mobNav5').textContent = t.mobNav5;
+      document.getElementById('mobNav5Badge').textContent = t.mobNav5Badge;
+
+      document.getElementById('heroBadge').textContent = t.heroBadge;
+      document.getElementById('heroTitle').innerHTML = t.heroTitle;
+      document.getElementById('heroDesc').innerHTML = t.heroDesc;
+      document.getElementById('heroBtnSize').querySelector('span').textContent = t.heroBtnSize;
+      document.getElementById('heroBtnColor').querySelector('span').textContent = t.heroBtnColor;
+
+      document.getElementById('step1Label').textContent = t.step1Label;
+      document.getElementById('compareToggleLabel').innerHTML = t.compareToggleLabel;
+      document.getElementById('humanScaleLabel').textContent = t.humanScaleLabel;
+      document.getElementById('rulerCenterLabel').textContent = t.rulerCenterLabel;
+      document.getElementById('ghostLabelText').textContent = t.ghostLabelText;
+      document.getElementById('person1Label').textContent = t.person1Label;
+      document.getElementById('legendYellow').innerHTML = t.legendYellow;
+      document.getElementById('legendBlue').innerHTML = t.legendBlue;
+
+      document.getElementById('lblMetricRib').textContent = t.lblMetricRib;
+      document.getElementById('lblMetricDiameter').textContent = t.lblMetricDiameter;
+      document.getElementById('lblMetricDiameterSub').textContent = t.lblMetricDiameterSub;
+      document.getElementById('lblMetricCapacity').textContent = t.lblMetricCapacity;
+      document.getElementById('lblMetricMech').textContent = t.lblMetricMech;
+
+      document.getElementById('golfCustomTitle').textContent = t.golfCustomTitle;
+      document.getElementById('golfCustomBadge').textContent = t.golfCustomBadge;
+      document.getElementById('golfRibLabel').textContent = t.golfRibLabel;
+      document.getElementById('golfHandleLabel').textContent = t.golfHandleLabel;
+      document.getElementById('golfHandleDefaultHint').textContent = t.golfHandleDefaultHint;
+      document.getElementById('evaNoteHint').innerHTML = t.evaNoteHint;
+
+      document.getElementById('useCasesTitle').textContent = t.useCasesTitle;
+      document.getElementById('ctaOrderText').textContent = t.ctaOrderText;
+      document.getElementById('ctaSubNote').textContent = t.ctaSubNote;
+
+      document.getElementById('eduTag').textContent = t.eduTag;
+      document.getElementById('eduTitle').textContent = t.eduTitle;
+      document.getElementById('eduDesc').textContent = t.eduDesc;
+      document.getElementById('eduCard1Title').textContent = t.eduCard1Title;
+      document.getElementById('eduCard1Desc').innerHTML = t.eduCard1Desc;
+      document.getElementById('eduCard2Title').textContent = t.eduCard2Title;
+      document.getElementById('eduCard2Desc').innerHTML = t.eduCard2Desc;
+      document.getElementById('eduCard3Title').textContent = t.eduCard3Title;
+      document.getElementById('eduCard3Desc').innerHTML = t.eduCard3Desc;
+
+      document.getElementById('tableTag').textContent = t.tableTag;
+      document.getElementById('tableTitle').textContent = t.tableTitle;
+      document.getElementById('tableHint').textContent = t.tableHint;
+      document.getElementById('thType').textContent = t.thType;
+      document.getElementById('thRib').textContent = t.thRib;
+      document.getElementById('thDia').textContent = t.thDia;
+      document.getElementById('thFeat').textContent = t.thFeat;
+      document.getElementById('thCap').textContent = t.thCap;
+
+      document.getElementById('colorTag').textContent = t.colorTag;
+      document.getElementById('colorTitle').textContent = t.colorTitle;
+      document.getElementById('colorSubtitle').textContent = t.colorSubtitle;
+      document.getElementById('tabColorAll').textContent = t.tabColorAll;
+      document.getElementById('tabColorPolos').textContent = t.tabColorPolos;
+      document.getElementById('tabColorSilver').textContent = t.tabColorSilver;
+      document.getElementById('colorSearchInput').placeholder = t.searchPlaceholder;
+      document.getElementById('silverPosLabel').textContent = t.silverPosLabel;
+      document.getElementById('btnSideColorTop').textContent = t.btnSideColorTop;
+      document.getElementById('btnSideSilverTop').textContent = t.btnSideSilverTop;
+      document.getElementById('thColorSample').textContent = t.thColorSample;
+      document.getElementById('thColorCode').textContent = t.thColorCode;
+      document.getElementById('thColorName').textContent = t.thColorName;
+      document.getElementById('thColorLayer').textContent = t.thColorLayer;
+      document.getElementById('thColorAction').textContent = t.thColorAction;
+      document.getElementById('colorEmptyState').textContent = t.colorEmpty;
+      document.getElementById('colorDisclaimer').textContent = t.colorDisclaimer;
+
+      document.getElementById('consultTitle').textContent = t.consultTitle;
+      document.getElementById('consultDesc').innerHTML = t.consultDesc;
+      document.getElementById('consultPoint1').innerHTML = t.consultPoint1;
+      document.getElementById('consultPoint2').innerHTML = t.consultPoint2;
+      document.getElementById('consultPoint3').innerHTML = t.consultPoint3;
+      document.getElementById('formBoxTitle').textContent = t.formBoxTitle;
+      document.getElementById('formBoxSub').textContent = t.formBoxSub;
+      document.getElementById('lblFormSize').textContent = t.lblFormSize;
+      document.getElementById('lblFormColor').textContent = t.lblFormColor;
+      document.getElementById('lblFormQty').textContent = t.lblFormQty;
+      document.getElementById('formQty').placeholder = t.qtyPlaceholder;
+      document.getElementById('lblFormName').textContent = t.lblFormName;
+      document.getElementById('formName').placeholder = t.namePlaceholder;
+      document.getElementById('lblFormPreview').textContent = t.lblFormPreview;
+      document.getElementById('waDirectText').textContent = t.waDirectText;
+      document.getElementById('copyBtnText').textContent = t.copyBtnText;
+
+      document.getElementById('stickyLabel').textContent = t.stickyLabel;
+      document.getElementById('stickyCtaBtn').textContent = t.stickyCtaBtn;
+      document.getElementById('footerAddr').textContent = t.footerAddr;
+      document.getElementById('footerSub1').textContent = t.footerSub1;
+      document.getElementById('footerSub2').textContent = t.footerSub2;
+
       renderSelectorButtons();
       renderGolfCustomOptions();
       renderTableAndMobileCards();
-      populateFormSelect();
+      populateFormSelects();
       updateVisualStage(activeIndex);
+      renderColorCatalog();
+      updateSelectedColorUI();
       updateInquiryMessage();
     }
 
-    // Render 5 Pill Buttons (Mobile-First Grid: 2 cols on mobile, last item spans 2 cols cleanly)
+    // ==========================================
+    // 6. UMBRELLA SIZE VISUALIZER LOGIC
+    // ==========================================
     function renderSelectorButtons() {
       sizeSelector.innerHTML = umbrellaData.map((item, idx) => {
         const isActive = idx === activeIndex;
@@ -852,12 +1439,12 @@
             onclick="selectUmbrella(${idx})"
             class="${isLastOnMobile} text-left px-3.5 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl border transition-all duration-200 flex items-center sm:flex-col sm:items-start justify-between gap-1 active:scale-[0.98] ${
               isActive 
-                ? 'bg-blue-600 border-blue-600 text-white shadow-md shadow-blue-600/20 ring-2 ring-blue-600/20' 
-                : 'bg-white border-slate-200/90 text-slate-700 hover:border-blue-300 hover:bg-blue-50/40'
+                ? 'bg-gradient-to-r from-[#E60000] to-[#B91C1C] border-[#E60000] text-white shadow-md shadow-[#E60000]/25 ring-2 ring-[#E60000]/25' 
+                : 'bg-white border-slate-200/90 text-slate-700 hover:border-red-300 hover:bg-red-50/50'
             }"
           >
-            <span class="text-xs sm:text-sm font-bold block leading-tight">${item.shortName}</span>
-            <span class="text-[11px] ${isActive ? 'text-blue-100' : 'text-slate-400'} font-medium">
+            <span class="text-xs sm:text-sm font-bold block leading-tight">${item.shortName[currentLang]}</span>
+            <span class="text-[11px] ${isActive ? 'text-red-100' : 'text-[#64748B]'} font-medium">
               ${item.mobileDim}
             </span>
           </button>
@@ -865,7 +1452,6 @@
       }).join('');
     }
 
-    // Render Golf 30" Customizer Buttons
     function renderGolfCustomOptions() {
       const ribContainer = document.getElementById('golfRibOptions');
       const handleContainer = document.getElementById('golfHandleOptions');
@@ -878,7 +1464,7 @@
               ? 'bg-amber-600 border-amber-600 text-white shadow-2xs' 
               : 'bg-white border-amber-200 text-slate-700 hover:bg-amber-100/50'
           }">
-            ${r.label}
+            ${r.label[currentLang]}
           </button>
         `;
       }).join('');
@@ -897,7 +1483,7 @@
                 ? 'bg-white/60 border-slate-200 text-slate-400 hover:bg-white'
                 : 'bg-white border-amber-200 text-slate-700 hover:bg-amber-100/50'
           }">
-            <span>${h.label}</span>
+            <span>${h.label[currentLang]}</span>
           </button>
         `;
       }).join('');
@@ -913,10 +1499,9 @@
     function selectGolfRib(ribId) {
       selectedGolfRib = ribId;
       const ribObj = golfRibChoices.find(r => r.id === ribId);
-      // If user switches to manual while Spon EVA is selected, reset handle to Kayu Standar
       if (!ribObj.isAuto && selectedGolfHandle === 'spon-eva') {
         selectedGolfHandle = 'kayu-standar';
-        showToast('Handel dikembalikan ke Kayu Standar (Spon EVA khusus varian Otomatis).');
+        showToast(i18n[currentLang].toastEvaReset);
       }
       renderGolfCustomOptions();
       updateVisualStage(activeIndex);
@@ -925,10 +1510,9 @@
 
     function selectGolfHandle(handleId) {
       const handleObj = golfHandleChoices.find(h => h.id === handleId);
-      // If user picks Spon EVA, auto-switch mechanism to Fiber Otomatis
       if (handleObj.requiresAuto) {
         selectedGolfRib = 'fiber-auto';
-        showToast('Mekanisme otomatis dipilih (Spon EVA khusus varian Otomatis).');
+        showToast(i18n[currentLang].toastEvaAuto);
       }
       selectedGolfHandle = handleId;
       renderGolfCustomOptions();
@@ -936,62 +1520,59 @@
       updateInquiryMessage();
     }
 
-    // Render Comparison Table (Desktop) & Cards (Mobile)
     function renderTableAndMobileCards() {
-      // Desktop Table
       comparisonTableBody.innerHTML = umbrellaData.map((item, idx) => {
         const isActive = idx === activeIndex;
         const featureSummary = item.id === 'golf-30' 
-          ? 'Ruji Single / Double / Fiber • Handel Kayu, Kayu J, Plastik Pedal, Spon EVA' 
-          : `${item.mechanism} • ${item.foldInfo}`;
+          ? (currentLang === 'id' ? 'Ruji Single / Double / Fiber • Handel Kayu, Kayu J, Plastik Pedal, Spon EVA' : 'Single / Double / Fiberglass Ribs • Wood, Wood J, Plastic Pedal, EVA Foam')
+          : `${item.mechanism[currentLang]} • ${item.foldInfo[currentLang]}`;
         return `
           <tr 
             onclick="selectUmbrella(${idx}); document.getElementById('visualizer').scrollIntoView({behavior: 'smooth'});"
-            class="cursor-pointer transition-colors ${isActive ? 'bg-blue-50/80' : 'hover:bg-slate-50'}"
+            class="cursor-pointer transition-colors ${isActive ? 'bg-red-50/80' : 'hover:bg-slate-50'}"
           >
             <td class="py-4 px-5 font-bold text-slate-900">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-full ${isActive ? 'bg-blue-600' : 'bg-slate-300'}"></span>
-                <span>${item.title}</span>
+                <span class="w-2.5 h-2.5 rounded-full ${isActive ? 'bg-[#E60000]' : 'bg-slate-300'}"></span>
+                <span>${item.title[currentLang]}</span>
               </div>
             </td>
-            <td class="py-4 px-5 font-medium text-amber-800">${item.ribIn} <span class="text-slate-500 font-normal">(${item.ribCm})</span></td>
-            <td class="py-4 px-5 font-bold text-blue-700">${item.diameterText}</td>
+            <td class="py-4 px-5 font-medium text-amber-800">${item.ribIn[currentLang]} <span class="text-slate-500 font-normal">(${item.ribCm})</span></td>
+            <td class="py-4 px-5 font-bold text-[#E60000]">${item.diameterText}</td>
             <td class="py-4 px-5 text-slate-600 text-xs">${featureSummary}</td>
             <td class="py-4 px-5">
               <span class="inline-block px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700">
-                ${item.capacity}
+                ${item.capacity[currentLang]}
               </span>
             </td>
           </tr>
         `;
       }).join('');
 
-      // Mobile Cards
       mobileComparisonCards.innerHTML = umbrellaData.map((item, idx) => {
         const isActive = idx === activeIndex;
         const extraNote = item.id === 'golf-30'
-          ? 'Custom: Ruji Single/Double/Fiber • Handel Kayu, Kayu J, Plastik Pedal, Spon EVA'
-          : `${item.mechanism} • ${item.foldInfo}`;
+          ? (currentLang === 'id' ? 'Custom: Ruji Single/Double/Fiber • Handel Kayu, Kayu J, Plastik Pedal, Spon EVA' : 'Custom: Single/Double/Fiberglass • Wood, Wood J, Pedal, EVA Foam')
+          : `${item.mechanism[currentLang]} • ${item.foldInfo[currentLang]}`;
         return `
           <div 
             onclick="selectUmbrella(${idx}); document.getElementById('visualizer').scrollIntoView({behavior: 'smooth'});"
             class="p-4 rounded-2xl border transition-all cursor-pointer active:scale-[0.99] ${
-              isActive ? 'bg-blue-50/70 border-blue-500 shadow-xs' : 'bg-white border-slate-200'
+              isActive ? 'bg-white border-[#E60000] ring-2 ring-[#E60000]/30 shadow-lg' : 'bg-white border-slate-700/30 shadow-md'
             }"
           >
             <div class="flex items-start justify-between gap-2 mb-2">
-              <span class="font-display font-bold text-sm text-slate-900">${item.title}</span>
-              <span class="shrink-0 px-2 py-0.5 rounded-md text-[10px] font-bold bg-blue-100 text-blue-800">${item.capacity}</span>
+              <span class="font-display font-bold text-sm text-slate-900">${item.title[currentLang]}</span>
+              <span class="shrink-0 px-2 py-0.5 rounded-md text-[10px] font-bold bg-red-100 text-[#E60000]">${item.capacity[currentLang]}</span>
             </div>
             <div class="grid grid-cols-2 gap-2 text-xs mb-2">
               <div class="bg-amber-50/90 px-2.5 py-1.5 rounded-lg">
-                <span class="text-[10px] text-amber-800 block">Jari-jari:</span>
-                <span class="font-bold text-slate-900">${item.ribIn} (${item.ribCm})</span>
+                <span class="text-[10px] text-amber-800 block">${currentLang === 'id' ? 'Jari-jari:' : 'Rib:'}</span>
+                <span class="font-bold text-slate-900">${item.ribIn[currentLang]} (${item.ribCm})</span>
               </div>
-              <div class="bg-blue-50/90 px-2.5 py-1.5 rounded-lg">
-                <span class="text-[10px] text-blue-800 block">Diameter Terbuka:</span>
-                <span class="font-bold text-blue-700">${item.diameterText}</span>
+              <div class="bg-red-50/90 px-2.5 py-1.5 rounded-lg">
+                <span class="text-[10px] text-red-800 block">${currentLang === 'id' ? 'Diameter Terbuka:' : 'Open Diameter:'}</span>
+                <span class="font-bold text-[#E60000]">${item.diameterText}</span>
               </div>
             </div>
             <p class="text-[11px] text-slate-500">${extraNote}</p>
@@ -1000,14 +1581,23 @@
       }).join('');
     }
 
-    // Populate Form Select
-    function populateFormSelect() {
+    function populateFormSelects() {
       formSizeSelect.innerHTML = umbrellaData.map((item, idx) => {
-        return `<option value="${idx}" ${idx === activeIndex ? 'selected' : ''}>${item.title} — Diameter ${item.diameterText}</option>`;
+        return `<option value="${idx}" ${idx === activeIndex ? 'selected' : ''}>${item.title[currentLang]} (${item.diameterText})</option>`;
       }).join('');
+
+      const t = i18n[currentLang];
+      const optionsHTML = [`<option value="">${t.formColorNone}</option>`];
+      katalogKain.forEach(c => {
+        const cName = currentLang === 'id' ? c.namaId : c.namaEn;
+        const cType = c.kategori === 'silver'
+          ? (currentLang === 'id' ? 'Lapis Silver Anti-UV' : 'Silver Anti-UV')
+          : (currentLang === 'id' ? 'Polos' : 'Solid');
+        optionsHTML.push(`<option value="${c.id}" ${c.id === selectedColorId ? 'selected' : ''}>[${c.kode}] ${cName} (${cType})</option>`);
+      });
+      formColorSelect.innerHTML = optionsHTML.join('');
     }
 
-    // Main Update Function
     function selectUmbrella(idx) {
       activeIndex = idx;
       renderSelectorButtons();
@@ -1022,58 +1612,49 @@
       const golfCustomizer = document.getElementById('golf30Customizer');
       const doubleRibIndicator = document.getElementById('doubleRibIndicator');
 
-      // Update Sticky Mobile Footer Text
-      document.getElementById('mobileStickyTitle').textContent = `${data.shortName} (${data.diameterText.replace('± ', '')})`;
+      document.getElementById('mobileStickyTitle').textContent = `${data.shortName[currentLang]} (${data.diameterText.replace('± ', '')})`;
 
-      // Show/Hide Golf 30" Customizer Panel
       let activeHandleShape = data.handleType;
-      let mechanismDisplay = data.mechanism;
-      let foldDisplay = data.foldInfo;
+      let mechanismDisplay = data.mechanism[currentLang];
+      let foldDisplay = data.foldInfo[currentLang];
 
       if (data.id === 'golf-30') {
         golfCustomizer.classList.remove('hidden');
         const ribObj = golfRibChoices.find(r => r.id === selectedGolfRib);
         const handleObj = golfHandleChoices.find(h => h.id === selectedGolfHandle);
-        mechanismDisplay = ribObj.label;
-        foldDisplay = `Handel: ${handleObj.label}`;
+        mechanismDisplay = ribObj.label[currentLang];
+        foldDisplay = `${currentLang === 'id' ? 'Handel' : 'Handle'}: ${handleObj.label[currentLang]}`;
         activeHandleShape = handleObj.shape;
 
-        if (ribObj.isDouble) {
-          doubleRibIndicator.classList.remove('opacity-0');
-          doubleRibIndicator.classList.add('opacity-100');
-        } else {
-          doubleRibIndicator.classList.remove('opacity-100');
-          doubleRibIndicator.classList.add('opacity-0');
-        }
+        doubleRibIndicator.classList.toggle('opacity-0', !ribObj.isDouble);
+        doubleRibIndicator.classList.toggle('opacity-100', ribObj.isDouble);
       } else {
         golfCustomizer.classList.add('hidden');
         doubleRibIndicator.classList.remove('opacity-100');
         doubleRibIndicator.classList.add('opacity-0');
       }
 
-      // 1. Update Text Details
-      document.getElementById('badgeHighlight').textContent = data.badge;
-      document.getElementById('specCategory').textContent = data.categoryLabel;
-      document.getElementById('specTitle').textContent = data.title;
-      document.getElementById('specSubtitle').textContent = data.subtitle;
-      document.getElementById('metricRibIn').textContent = data.ribIn;
-      document.getElementById('metricRibCm').textContent = `${data.ribCm} (1 sisi)`;
+      document.getElementById('badgeHighlight').textContent = data.badge[currentLang];
+      document.getElementById('specCategory').textContent = data.categoryLabel[currentLang];
+      document.getElementById('specTitle').textContent = data.title[currentLang];
+      document.getElementById('specSubtitle').textContent = data.subtitle[currentLang];
+      document.getElementById('metricRibIn').textContent = data.ribIn[currentLang];
+      document.getElementById('metricRibCm').textContent = `${data.ribCm} (${currentLang === 'id' ? '1 sisi' : '1 side'})`;
       document.getElementById('metricDiameter').textContent = data.diameterText;
-      document.getElementById('metricCapacity').textContent = data.capacity;
-      document.getElementById('metricCapacityNote').textContent = data.capacityNote;
+      document.getElementById('metricCapacity').textContent = data.capacity[currentLang];
+      document.getElementById('metricCapacityNote').textContent = data.capacityNote[currentLang];
       document.getElementById('metricMechanism').textContent = mechanismDisplay;
       document.getElementById('metricFoldLength').textContent = foldDisplay;
 
-      document.getElementById('specUseCases').innerHTML = data.useCases.map(u => `
+      document.getElementById('specUseCases').innerHTML = data.useCases[currentLang].map(u => `
         <li class="flex items-start gap-2">
-          <svg class="w-4 h-4 text-blue-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <svg class="w-4 h-4 text-[#E60000] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
           </svg>
           <span>${u}</span>
         </li>
       `).join('');
 
-      // 2. Calculate Proportional SVG Geometry
       const scalePxPerCm = 2.4;
       const halfSpanPx = (data.diameterAvgCm / 2) * scalePxPerCm;
       const leftX = 220 - halfSpanPx;
@@ -1082,30 +1663,25 @@
       const apexY = Math.max(26, 115 - (halfSpanPx * 0.56));
       const controlY = apexY - (halfSpanPx * 0.25);
 
-      // Update Canopy Path
       const midLeftX = 220 - (halfSpanPx * 0.5);
       const midRightX = 220 + (halfSpanPx * 0.5);
       const canopyD = `M ${leftX} ${rimY} Q 220 ${controlY} ${rightX} ${rimY} Q ${midRightX} ${rimY - 9} 220 ${rimY} Q ${midLeftX} ${rimY - 9} ${leftX} ${rimY} Z`;
       document.getElementById('canopyMain').setAttribute('d', canopyD);
 
-      // Center Panel Highlight
       const panelLeftX = 220 - (halfSpanPx * 0.38);
       const panelRightX = 220 + (halfSpanPx * 0.38);
       const centerD = `M ${panelLeftX} ${rimY - 3} Q 220 ${controlY} ${panelRightX} ${rimY - 3} Q 220 ${rimY - 9} ${panelLeftX} ${rimY - 3} Z`;
       document.getElementById('canopyCenter').setAttribute('d', centerD);
 
-      // Rib Highlight Curve
       const ribCtrlX = 220 - (halfSpanPx * 0.52);
       const ribCtrlY = apexY + ((rimY - apexY) * 0.36);
       const ribD = `M 220 ${apexY + 4} Q ${ribCtrlX} ${ribCtrlY} ${leftX} ${rimY}`;
       document.getElementById('ribHighlight').setAttribute('d', ribD);
 
-      // Shaft & Tip Positions
       document.getElementById('umbrellaTip').setAttribute('y1', apexY - 11);
       document.getElementById('umbrellaTip').setAttribute('y2', apexY + 4);
       document.getElementById('umbrellaShaft').setAttribute('y1', apexY + 2);
       
-      // Dynamic Handle Rendering (Supports Wood Straight, Wood J-Hook, Plastic Pedal, Spon EVA, Compact)
       const handleEl = document.getElementById('umbrellaHandle');
       handleEl.setAttribute('stroke', '#0f172a');
 
@@ -1139,13 +1715,11 @@
         handleEl.setAttribute('stroke-width', '7');
       }
 
-      // Rib Callout Badge Position & Text
       const calloutX = Math.max(76, ribCtrlX - 24);
       const calloutY = Math.max(32, ribCtrlY - 22);
       document.getElementById('ribCallout').setAttribute('transform', `translate(${calloutX}, ${calloutY})`);
-      document.getElementById('ribCalloutText').textContent = data.ribShortCallout;
+      document.getElementById('ribCalloutText').textContent = data.ribShortCallout[currentLang];
 
-      // Diameter Dimension Lines & Arrows
       document.getElementById('dimLineLeft').setAttribute('x1', leftX);
       document.getElementById('dimLineLeft').setAttribute('x2', leftX);
       document.getElementById('dimLineRight').setAttribute('x1', rightX);
@@ -1154,9 +1728,8 @@
       document.getElementById('dimArrow').setAttribute('x2', rightX - 3);
       document.getElementById('arrowHeadL').setAttribute('points', `${leftX},136 ${leftX + 8},132 ${leftX + 8},140`);
       document.getElementById('arrowHeadR').setAttribute('points', `${rightX},136 ${rightX - 8},132 ${rightX - 8},140`);
-      document.getElementById('diameterCalloutText').textContent = `Diameter: ${data.diameterText}`;
+      document.getElementById('diameterCalloutText').textContent = `${currentLang === 'id' ? 'Diameter' : 'Span'}: ${data.diameterText}`;
 
-      // 3. Update Human Silhouettes
       const person1 = document.getElementById('person1');
       const person2 = document.getElementById('person2');
       const person2Label = document.getElementById('person2Label');
@@ -1165,20 +1738,19 @@
         person1.setAttribute('transform', 'translate(186, 133)');
         person2.setAttribute('transform', 'translate(254, 139)');
         person2.setAttribute('opacity', '1');
-        person2Label.textContent = 'Orang ke-2';
+        person2Label.textContent = currentLang === 'id' ? 'Orang ke-2' : '2nd Person';
       } else if (data.peopleCount > 1) {
         person1.setAttribute('transform', 'translate(196, 133)');
         person2.setAttribute('transform', 'translate(256, 139)');
         person2.setAttribute('opacity', '0.45');
-        person2Label.textContent = 'Ekstra Ruang';
+        person2Label.textContent = currentLang === 'id' ? 'Ekstra Ruang' : 'Extra Space';
       } else {
         person1.setAttribute('transform', 'translate(202, 133)');
         person2.setAttribute('transform', 'translate(262, 139)');
         person2.setAttribute('opacity', '0.18');
-        person2Label.textContent = 'Di Luar';
+        person2Label.textContent = currentLang === 'id' ? 'Di Luar' : 'Outside';
       }
 
-      // 4. Move Raindrops
       const rainL = Math.max(18, leftX - 18);
       const rainR = Math.min(422, rightX + 18);
       document.getElementById('rainLeft1').setAttribute('x1', rainL);
@@ -1196,50 +1768,235 @@
       document.getElementById('rainRight3').setAttribute('x2', rainR - 8);
     }
 
-    // Toggle Ghost Comparison
-    compareToggle.addEventListener('change', (e) => {
-      if (e.target.checked) {
-        ghostComparison.classList.remove('opacity-0');
-        ghostComparison.classList.add('opacity-100');
-      } else {
-        ghostComparison.classList.remove('opacity-100');
-        ghostComparison.classList.add('opacity-0');
+    // ==========================================
+    // 7. FABRIC COLOR CATALOG LOGIC
+    // ==========================================
+    function renderColorCatalog() {
+      const t = i18n[currentLang];
+      const bannerEl = document.getElementById('colorInfoBanner');
+      if (colorFilter === 'all') bannerEl.innerHTML = t.bannerAll;
+      else if (colorFilter === 'polos') bannerEl.innerHTML = t.bannerPolos;
+      else bannerEl.innerHTML = t.bannerSilver;
+
+      const selectedColorObj = katalogKain.find(c => c.id === selectedColorId);
+      const showSilverBar = colorFilter === 'silver' || (selectedColorObj && selectedColorObj.kategori === 'silver');
+      const silverBar = document.getElementById('silverPositionBar');
+      silverBar.classList.toggle('hidden', !showSilverBar);
+      silverBar.classList.toggle('flex', showSilverBar);
+
+      const keyword = colorSearch.toLowerCase().trim();
+      const filtered = katalogKain.filter(item => {
+        const matchTab = colorFilter === 'all' || item.kategori === colorFilter;
+        const matchSearch = !keyword ||
+          item.kode.toLowerCase().includes(keyword) ||
+          item.namaId.toLowerCase().includes(keyword) ||
+          item.namaEn.toLowerCase().includes(keyword);
+        return matchTab && matchSearch;
+      });
+
+      const tbody = document.getElementById('colorCatalogBody');
+      const emptyEl = document.getElementById('colorEmptyState');
+      document.getElementById('colorCountInfo').textContent = t.colorCountFmt(filtered.length);
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
       }
+      emptyEl.classList.add('hidden');
+
+      tbody.innerHTML = filtered.map((item, idx) => {
+        const isSelected = item.id === selectedColorId;
+        const displayName = currentLang === 'id' ? item.namaId : item.namaEn;
+        const swatchHTML = item.kategori === 'silver'
+          ? `<div class="inline-flex items-center gap-1 sm:gap-1.5" title="Warna & Lapisan Silver Anti-UV">
+               <span class="w-6 h-5 sm:w-8 sm:h-6 rounded-md border border-slate-300 shadow-2xs inline-block" style="background-color: ${item.hex};"></span>
+               <span class="w-6 h-5 sm:w-8 sm:h-6 rounded-md border border-slate-300 shadow-2xs inline-block swatch-silver-bg"></span>
+             </div>`
+          : `<span class="w-9 h-5 sm:w-10 sm:h-6 rounded-md border border-slate-300 shadow-2xs inline-block" style="background-color: ${item.hex};"></span>`;
+
+        const layerBadge = item.kategori === 'silver'
+          ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold bg-sky-100 text-sky-800 border border-sky-200">${t.badgeSilver}</span>`
+          : `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold bg-slate-100 text-slate-700 border border-slate-200">${t.badgePolos}</span>`;
+
+        return `
+          <tr class="transition-colors ${isSelected ? 'bg-red-50/90' : 'hover:bg-slate-50'}">
+            <td class="hidden sm:table-cell py-3 px-4 text-slate-500 font-medium">${idx + 1}</td>
+            <td class="py-3 px-3 sm:px-4">${swatchHTML}</td>
+            <td class="py-3 px-2.5 sm:px-4">
+              <span class="inline-block bg-slate-800 text-white font-bold px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md text-[11px] sm:text-xs">${item.kode}</span>
+            </td>
+            <td class="py-3 px-2.5 sm:px-4">
+              <span class="font-semibold text-slate-900 block leading-snug">${displayName}</span>
+              <span class="md:hidden mt-1 inline-block">${layerBadge}</span>
+            </td>
+            <td class="hidden md:table-cell py-3 px-4">${layerBadge}</td>
+            <td class="py-3 px-3 sm:px-4 text-right">
+              <button type="button" onclick="selectFabricColor('${item.id}')" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold transition-all whitespace-nowrap ${
+                isSelected
+                  ? 'bg-[#E60000] text-white shadow-2xs'
+                  : 'bg-white border border-slate-300 text-slate-700 hover:border-[#E60000] hover:text-[#E60000]'
+              }">
+                ${isSelected ? t.btnChosenColor : t.btnChooseColor}
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function selectFabricColor(colorId) {
+      selectedColorId = colorId;
+      formColorSelect.value = colorId;
+      renderColorCatalog();
+      updateSelectedColorUI();
+      updateInquiryMessage();
+
+      const c = katalogKain.find(x => x.id === colorId);
+      if (c) {
+        const cName = currentLang === 'id' ? c.namaId : c.namaEn;
+        showToast(currentLang === 'id'
+          ? `Warna [${c.kode}] ${cName} ditambahkan ke form konsultasi.`
+          : `Color [${c.kode}] ${cName} added to inquiry form.`
+        );
+      }
+    }
+
+    function clearSelectedColor() {
+      selectedColorId = '';
+      formColorSelect.value = '';
+      renderColorCatalog();
+      updateSelectedColorUI();
+      updateInquiryMessage();
+    }
+
+    function setSilverSide(side) {
+      silverSide = side;
+      const btnColorTop = document.getElementById('btnSideColorTop');
+      const btnSilverTop = document.getElementById('btnSideSilverTop');
+      if (side === 'color-top') {
+        btnColorTop.className = 'px-3 py-1.5 rounded-lg font-semibold border transition-all bg-amber-600 text-white border-amber-600';
+        btnSilverTop.className = 'px-3 py-1.5 rounded-lg font-semibold border transition-all bg-white text-slate-700 border-amber-300 hover:bg-amber-100/50';
+      } else {
+        btnSilverTop.className = 'px-3 py-1.5 rounded-lg font-semibold border transition-all bg-amber-600 text-white border-amber-600';
+        btnColorTop.className = 'px-3 py-1.5 rounded-lg font-semibold border transition-all bg-white text-slate-700 border-amber-300 hover:bg-amber-100/50';
+      }
+      updateSelectedColorUI();
+      updateInquiryMessage();
+    }
+
+    function updateSelectedColorUI() {
+      const statusBox = document.getElementById('selectedColorStatus');
+      const c = katalogKain.find(x => x.id === selectedColorId);
+      if (!c) {
+        statusBox.classList.add('hidden');
+        statusBox.classList.remove('inline-flex');
+        return;
+      }
+      statusBox.classList.remove('hidden');
+      statusBox.classList.add('inline-flex');
+      document.getElementById('selectedColorDot').style.backgroundColor = c.hex;
+
+      const cName = currentLang === 'id' ? c.namaId : c.namaEn;
+      let sideNote = '';
+      if (c.kategori === 'silver') {
+        sideNote = silverSide === 'color-top'
+          ? (currentLang === 'id' ? ' • Warna Atas / Silver Bawah' : ' • Color Top / Silver Bottom')
+          : (currentLang === 'id' ? ' • Silver Atas / Warna Bawah' : ' • Silver Top / Color Bottom');
+      }
+      document.getElementById('selectedColorText').textContent = `[${c.kode}] ${cName}${sideNote}`;
+    }
+
+    document.querySelectorAll('.color-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.color-tab-btn').forEach(b => {
+          b.className = 'color-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold transition-all bg-white text-slate-700 border border-slate-200 hover:bg-slate-100';
+        });
+        btn.className = 'color-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold transition-all bg-[#E60000] text-white shadow-2xs';
+        colorFilter = btn.dataset.filter;
+        renderColorCatalog();
+      });
     });
 
-    // Sync Form & Generated Message (Includes Golf 30" Custom Specs if chosen)
+    document.getElementById('colorSearchInput').addEventListener('input', e => {
+      colorSearch = e.target.value;
+      renderColorCatalog();
+    });
+
+    // ==========================================
+    // 8. INQUIRY & WHATSAPP SYNC
+    // ==========================================
+    compareToggle.addEventListener('change', (e) => {
+      ghostComparison.classList.toggle('opacity-0', !e.target.checked);
+      ghostComparison.classList.toggle('opacity-100', e.target.checked);
+    });
+
     function updateInquiryMessage() {
       const selectedIdx = parseInt(formSizeSelect.value, 10);
       const item = umbrellaData[selectedIdx];
       const qty = formQty.value ? `${formQty.value} pcs` : '___ pcs';
-      const sender = formName.value.trim() ? `Saya ${formName.value.trim()}` : 'Halo Alat Promosi Bali';
+      const nameVal = formName.value.trim();
 
       let customSpecText = '';
       if (item.id === 'golf-30') {
         const ribObj = golfRibChoices.find(r => r.id === selectedGolfRib);
         const handleObj = golfHandleChoices.find(h => h.id === selectedGolfHandle);
-        customSpecText = ` (Request: ${ribObj.label}, Handel ${handleObj.label})`;
+        customSpecText = currentLang === 'id'
+          ? ` (Request: ${ribObj.label.id}, Handel ${handleObj.label.id})`
+          : ` (Custom: ${ribObj.label.en}, ${handleObj.label.en} Handle)`;
       }
 
-      generatedMessage.value = `${sender}, saya tertarik memesan *${item.title}*${customSpecText} — Diameter terbuka ${item.diameterText} untuk estimasi jumlah *${qty}*. Boleh dibantu buatkan penawaran harga dan mockup desain gratisnya? Terima kasih.`;
+      let colorSpecText = '';
+      const c = katalogKain.find(x => x.id === selectedColorId);
+      if (c) {
+        const cName = currentLang === 'id' ? c.namaId : c.namaEn;
+        if (c.kategori === 'silver') {
+          const sideDesc = silverSide === 'color-top'
+            ? (currentLang === 'id' ? 'Lapis Silver Anti-UV — Warna di Atas & Silver di Bawah' : 'Silver Anti-UV — Color on Top & Silver Underneath')
+            : (currentLang === 'id' ? 'Lapis Silver Anti-UV — Silver di Atas & Warna di Bawah' : 'Silver Anti-UV — Silver on Top & Color Underneath');
+          colorSpecText = currentLang === 'id'
+            ? ` dengan warna kain *Kode ${c.kode} (${cName} — ${sideDesc})*`
+            : ` in fabric color *Code ${c.kode} (${cName} — ${sideDesc})*`;
+        } else {
+          colorSpecText = currentLang === 'id'
+            ? ` dengan warna kain *Kode ${c.kode} (${cName} — Polos)*`
+            : ` in fabric color *Code ${c.kode} (${cName} — Solid)*`;
+        }
+      }
+
+      let msg = '';
+      if (currentLang === 'id') {
+        const sender = nameVal ? `Saya ${nameVal}` : 'Halo Alat Promosi Bali';
+        msg = `${sender}, saya tertarik memesan *${item.title.id}*${customSpecText}${colorSpecText} — Diameter terbuka ${item.diameterText} untuk estimasi jumlah *${qty}*. Boleh dibantu buatkan penawaran harga dan mockup desain gratisnya? Terima kasih.`;
+      } else {
+        const sender = nameVal ? `Hi Alat Promosi Bali, I'm ${nameVal}` : 'Hi Alat Promosi Bali';
+        msg = `${sender}, I am interested in ordering *${item.title.en}*${customSpecText}${colorSpecText} — Open diameter ${item.diameterText} for an estimated quantity of *${qty}*. Could you please send a quote and a free digital logo mockup? Thank you.`;
+      }
+
+      generatedMessage.value = msg;
+      document.getElementById('waDirectBtn').href = `https://wa.me/6281337070502?text=${encodeURIComponent(msg)}`;
     }
 
     formSizeSelect.addEventListener('change', (e) => {
-      const idx = parseInt(e.target.value, 10);
-      selectUmbrella(idx);
+      selectUmbrella(parseInt(e.target.value, 10));
+    });
+    formColorSelect.addEventListener('change', (e) => {
+      selectedColorId = e.target.value;
+      renderColorCatalog();
+      updateSelectedColorUI();
+      updateInquiryMessage();
     });
     formQty.addEventListener('input', updateInquiryMessage);
     formName.addEventListener('input', updateInquiryMessage);
 
-    // Copy to Clipboard
     copyMsgBtn.addEventListener('click', () => {
       generatedMessage.select();
       generatedMessage.setSelectionRange(0, 99999);
       try {
         document.execCommand('copy');
-        showToast('Teks pesan berhasil disalin! Silakan tempel di WhatsApp.');
+        showToast(i18n[currentLang].toastCopied);
       } catch (err) {
-        showToast('Gagal menyalin otomatis, silakan salin teks di kotak.');
+        showToast(i18n[currentLang].toastCopyFail);
       }
     });
 
@@ -1251,8 +2008,8 @@
       }, 3200);
     }
 
-    // Boot
-    init();
+    // Boot Application
+    setLanguage('id');
   </script>
 </body>
 </html>
