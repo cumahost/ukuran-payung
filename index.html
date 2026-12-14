@@ -718,11 +718,11 @@
 
             <div>
               <label id="lblFormPreview" class="block text-xs font-semibold text-slate-700 mb-1">Preview Pesan Siap Kirim</label>
-              <textarea id="generatedMessage" rows="3" readonly class="w-full rounded-xl border border-slate-200 bg-slate-100 p-3 text-xs text-slate-700 leading-relaxed focus:outline-none"></textarea>
+              <textarea id="generatedMessage" rows="6" readonly class="w-full rounded-xl border border-slate-200 bg-slate-100 p-3 text-xs text-slate-700 leading-relaxed focus:outline-none font-mono"></textarea>
             </div>
 
             <div class="pt-1 flex flex-col sm:flex-row gap-2">
-              <a id="waDirectBtn" href="https://wa.me/6281337070502" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold py-3.5 px-4 rounded-xl transition-all active:scale-95">
+              <a id="waDirectBtn" href="https://api.whatsapp.com/send?phone=6281337070502" target="_blank" rel="noopener noreferrer" onclick="openWhatsAppInstant(event)" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold py-3.5 px-4 rounded-xl transition-all active:scale-95">
                 <span id="waDirectText">Kirim via WhatsApp</span>
               </a>
               <button type="button" id="copyMsgBtn" class="sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold py-3.5 px-4 rounded-xl transition-all active:scale-95">
@@ -1937,44 +1937,82 @@
       const qty = formQty.value ? `${formQty.value} pcs` : '___ pcs';
       const nameVal = formName.value.trim();
 
-      let customSpecText = '';
+      let customSpecLine = '';
       if (item.id === 'golf-30') {
         const ribObj = golfRibChoices.find(r => r.id === selectedGolfRib);
         const handleObj = golfHandleChoices.find(h => h.id === selectedGolfHandle);
-        customSpecText = currentLang === 'id'
-          ? ` (Request: ${ribObj.label.id}, Handel ${handleObj.label.id})`
-          : ` (Custom: ${ribObj.label.en}, ${handleObj.label.en} Handle)`;
+        customSpecLine = currentLang === 'id'
+          ? `\n• *Opsi Custom:* ${ribObj.label.id} | Handel ${handleObj.label.id}`
+          : `\n• *Custom Spec:* ${ribObj.label.en} | ${handleObj.label.en} Handle`;
       }
 
-      let colorSpecText = '';
+      let colorSpecValue = currentLang === 'id'
+        ? 'Belum dipilih (mohon info stok warna)'
+        : 'Not selected yet (please share available colors)';
+
       const c = katalogKain.find(x => x.id === selectedColorId);
       if (c) {
         const cName = currentLang === 'id' ? c.namaId : c.namaEn;
         if (c.kategori === 'silver') {
           const sideDesc = silverSide === 'color-top'
-            ? (currentLang === 'id' ? 'Lapis Silver Anti-UV — Warna di Atas & Silver di Bawah' : 'Silver Anti-UV — Color on Top & Silver Underneath')
-            : (currentLang === 'id' ? 'Lapis Silver Anti-UV — Silver di Atas & Warna di Bawah' : 'Silver Anti-UV — Silver on Top & Color Underneath');
-          colorSpecText = currentLang === 'id'
-            ? ` dengan warna kain *Kode ${c.kode} (${cName} — ${sideDesc})*`
-            : ` in fabric color *Code ${c.kode} (${cName} — ${sideDesc})*`;
+            ? (currentLang === 'id' ? 'Lapis Silver Anti-UV (Warna di Atas, Silver di Bawah)' : 'Silver Anti-UV (Color on Top, Silver Underneath)')
+            : (currentLang === 'id' ? 'Lapis Silver Anti-UV (Silver di Atas, Warna di Bawah)' : 'Silver Anti-UV (Silver on Top, Color Underneath)');
+          colorSpecValue = `Kode ${c.kode} - ${cName} [${sideDesc}]`;
         } else {
-          colorSpecText = currentLang === 'id'
-            ? ` dengan warna kain *Kode ${c.kode} (${cName} — Polos)*`
-            : ` in fabric color *Code ${c.kode} (${cName} — Solid)*`;
+          colorSpecValue = currentLang === 'id'
+            ? `Kode ${c.kode} - ${cName} [Polos]`
+            : `Code ${c.kode} - ${cName} [Solid]`;
         }
       }
 
       let msg = '';
       if (currentLang === 'id') {
-        const sender = nameVal ? `Saya ${nameVal}` : 'Halo Alat Promosi Bali';
-        msg = `${sender}, saya tertarik memesan *${item.title.id}*${customSpecText}${colorSpecText} — Diameter terbuka ${item.diameterText} untuk estimasi jumlah *${qty}*. Boleh dibantu buatkan penawaran harga dan mockup desain gratisnya? Terima kasih.`;
+        const greeting = nameVal
+          ? `Halo *Alat Promosi Bali*,\nSaya *${nameVal}*, ingin konsultasi pesanan payung promosi dengan detail berikut:`
+          : `Halo *Alat Promosi Bali*,\nSaya ingin konsultasi pesanan payung promosi dengan detail berikut:`;
+
+        msg = [
+          greeting,
+          '',
+          `• *Jenis & Ukuran:* ${item.title.id} (Ø ${item.diameterText.replace('± ', '')})`,
+          customSpecLine ? customSpecLine.trim() : null,
+          `• *Warna Kain:* ${colorSpecValue}`,
+          `• *Estimasi Jumlah:* ${qty}`,
+          '',
+          'Mohon dibantu estimasi harga & *mockup desain gratisnya*. Terima kasih.'
+        ].filter(line => line !== null).join('\n');
       } else {
-        const sender = nameVal ? `Hi Alat Promosi Bali, I'm ${nameVal}` : 'Hi Alat Promosi Bali';
-        msg = `${sender}, I am interested in ordering *${item.title.en}*${customSpecText}${colorSpecText} — Open diameter ${item.diameterText} for an estimated quantity of *${qty}*. Could you please send a quote and a free digital logo mockup? Thank you.`;
+        const greeting = nameVal
+          ? `Hello *Alat Promosi Bali*,\nI am *${nameVal}*, and I would like to inquire about custom umbrellas with the following specs:`
+          : `Hello *Alat Promosi Bali*,\nI would like to inquire about custom umbrellas with the following specs:`;
+
+        msg = [
+          greeting,
+          '',
+          `• *Umbrella Model:* ${item.title.en} (Ø ${item.diameterText.replace('± ', '')})`,
+          customSpecLine ? customSpecLine.trim() : null,
+          `• *Fabric Color:* ${colorSpecValue}`,
+          `• *Est. Quantity:* ${qty}`,
+          '',
+          'Could you please share a quote and a *free digital logo mockup*? Thank you.'
+        ].filter(line => line !== null).join('\n');
       }
 
       generatedMessage.value = msg;
-      document.getElementById('waDirectBtn').href = `https://wa.me/6281337070502?text=${encodeURIComponent(msg)}`;
+      document.getElementById('waDirectBtn').href = `https://api.whatsapp.com/send?phone=6281337070502&text=${encodeURIComponent(msg)}`;
+    }
+
+    // Membuka aplikasi WhatsApp secara instan di HP (native scheme) dan fallback ke web di desktop
+    function openWhatsAppInstant(e) {
+      const msg = generatedMessage.value;
+      const encodedMsg = encodeURIComponent(msg);
+      const phone = '6281337070502';
+      const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+
+      if (isMobile) {
+        e.preventDefault();
+        window.location.href = `whatsapp://send?phone=${phone}&text=${encodedMsg}`;
+      }
     }
 
     formSizeSelect.addEventListener('change', (e) => {
